@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang='ar' dir='rtl'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<link rel='icon' href='data:,'>
+<title>تقدير خطورة ترك الموظف</title>
+<style>
+:root{
+  --gd:#04503a;--gm:#0a452f;--tl:#00b17f;--tld:#00825b;--tlb:#00a374;
+  --ink:#0b2a1f;--inkh:#0b1f17;--mut:#456558;
+  --bd:#cfe5db;--bdl:#d6ebe2;--surf:#f6fbf9;
+  --card:rgba(255,255,255,.82);--card2:rgba(255,255,255,.94);
+  --sh:0 4px 18px rgba(4,80,58,.10);--shs:0 2px 8px rgba(4,80,58,.08);
+  --r1:14px;--r2:12px;--r3:10px;
+  --hi:#dc2626;--hit:#991b1b;--hib:#fee2e2;
+  --md:#d97706;--mdt:#92400e;--mdb:#fef3c7;
+  --lo:#059669;--lot:#065f46;--lob:#dcfce7;
+}
+*{box-sizing:border-box;margin:0;padding:0;scrollbar-width:thin;scrollbar-color:#7fc9b0 transparent}
+button,input{font-family:inherit}
+html,body{height:100%;overflow:hidden;background:transparent}
+body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:var(--ink);font-size:13px;line-height:1.6}
+[hidden]{display:none!important}
+:focus-visible{outline:2.5px solid var(--tl);outline-offset:2px}
+.app{height:100%;display:flex;flex-direction:column;gap:8px;padding:8px 10px}
+.card,.pan{background:var(--card);border:1px solid rgba(255,255,255,.92);border-radius:var(--r1);box-shadow:var(--sh)}
+.hdr{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 14px;padding:9px 16px;border-right:5px solid var(--tl);background:linear-gradient(135deg,rgba(255,255,255,.90),rgba(242,250,246,.84))}
+.hdr-id{min-width:210px}
+.hdr h1{font-size:19px;color:var(--inkh);line-height:1.3}
+.hdr p{font-size:12px;color:var(--gm)}
+.hdr-r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tabs{display:inline-flex;align-items:center;gap:4px;padding:4px;border-radius:var(--r2);background:#e7f3ee;border:1px solid var(--bd)}
+.tab{position:relative;min-height:36px;padding:6px 14px;border:none;border-radius:9px;background:transparent;color:var(--mut);font-size:12.5px;font-weight:bold;cursor:pointer;white-space:nowrap;transition:background-color .22s ease,color .22s ease}
+.tab:hover{color:var(--gd);background:rgba(255,255,255,.55)}
+.tab[aria-selected='true']{background:#fff;color:var(--gd);box-shadow:var(--shs)}
+.tab[aria-selected='true']::after{content:'';position:absolute;inset:auto 12px 2px;border-bottom:2.5px solid var(--tl);border-radius:2px}
+.srv{display:inline-flex;align-items:center;gap:7px;padding:6px 13px;border-radius:20px;background:var(--gd);color:#fff;font-size:12px;white-space:nowrap}
+.srv i{width:9px;height:9px;border-radius:50%;background:#f59e0b;flex-shrink:0}
+.srv.ok i{background:#4ade80}
+@media(prefers-reduced-motion:no-preference){
+  .srv:not(.ok) i{animation:pd 1.2s infinite}
+  .sp{animation:spin 1s linear infinite}
+  .rc{animation:fu .35s ease-out backwards}
+  .md{animation:fu .22s ease-out}
+  .emp-c,.cmp-card,.b1,.b2,.mb,.act-btn{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease,background-color .22s ease}
+}
+@keyframes pd{0%{box-shadow:0 0 0 0 rgba(245,158,11,.7)}100%{box-shadow:0 0 0 9px rgba(245,158,11,0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fu{from{opacity:0;transform:translateY(10px)}}
+.tp{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px}
+#panel-demo{overflow-y:auto;padding-left:2px}
+.main{flex:1;min-height:0;display:grid;grid-template-columns:1.7fr 1fr;gap:8px}
+.pan{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.pan-h{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 14px;font-size:14.5px;font-weight:bold;color:var(--gd);border-bottom:1px solid rgba(4,80,58,.1);background:linear-gradient(180deg,rgba(255,255,255,.6),rgba(246,251,249,.4))}
+.pan-b{flex:1;min-height:0;overflow-y:auto;padding:10px 14px}
+.note{background:#fff8e6;border-right:4px solid #e0a526;border-radius:8px;padding:7px 12px;font-size:12px;color:#7a5200;margin-bottom:10px}
+.secs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;align-items:start}
+.sec{background:rgba(255,255,255,.76);border:1px solid var(--bdl);border-radius:var(--r2);padding:10px 12px}
+.sec-t{display:flex;align-items:center;gap:8px;font-weight:bold;font-size:13.5px;color:var(--gd);margin-bottom:8px}
+.n{width:7px;height:17px;border-radius:4px;background:linear-gradient(180deg,var(--tl),var(--gd));flex-shrink:0}
+.fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:8px}
+.fi label{display:block;font-size:11.5px;font-weight:bold;color:var(--mut);margin-bottom:2px}
+.fi:focus-within label{color:var(--tld)}
+.fi input,.cs-btn{width:100%;padding:6px 9px;border:1.5px solid var(--bd);border-radius:7px;font-size:13px;background:var(--surf);color:var(--ink)}
+.fi input:focus,.cs-btn:focus-visible{outline:none;border-color:var(--tl);box-shadow:0 0 0 3px rgba(0,177,127,.18)}
+.cs{position:relative}
+.cs.open{z-index:60}
+.cs-btn{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:6px;text-align:right}
+.cs-lbl{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-caret{font-size:9px;color:var(--mut)}
+.cs-list{display:none;position:absolute;top:100%;right:0;left:0;margin-top:3px;background:#fff;border:1.5px solid #bfe3d4;border-radius:8px;box-shadow:0 8px 24px rgba(4,80,58,.22);max-height:210px;overflow-y:auto}
+.cs.open .cs-list{display:block}
+.cs-item{padding:6px 11px;font-size:13px;cursor:pointer}
+.cs-item:hover{background:#e8f6f0}
+.cs-item.sel{background:#d3efe3;color:var(--gd);font-weight:bold}
+.btns{display:flex;gap:10px;margin-bottom:10px}
+.b1,.b2{flex:1;padding:10px 12px;font-size:13.5px;border-radius:var(--r3);cursor:pointer;min-height:40px}
+.b1{border:none;font-weight:bold;color:#fff;background:linear-gradient(135deg,var(--gd),var(--tlb));box-shadow:0 3px 10px rgba(0,120,90,.28)}
+.b1:hover{filter:brightness(1.06)}
+.b1:disabled{background:#7d9b8f;box-shadow:none;cursor:wait}
+.b2{border:1.5px solid #9fcfbd;background:#fff;color:var(--gd);font-weight:600}
+.b2:hover{background:#eef8f4}
+.ld{display:flex;align-items:center;gap:12px;padding:12px;background:#fff;border-radius:var(--r3);margin-bottom:10px}
+.sp{width:22px;height:22px;border:3px solid var(--bd);border-top-color:var(--tlb);border-radius:50%;flex-shrink:0}
+.lm{font-weight:bold;color:var(--gd)}
+.lt{font-size:11.5px;color:var(--mut)}
+.err{padding:10px;border-radius:var(--r3);background:#fef2f2;color:var(--hit);font-weight:bold;margin-bottom:10px;border:1px solid #fecaca}
+.live-pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:14px;background:#e6faf2;border:1px solid var(--tl);color:var(--gd);font-size:11.5px;font-weight:bold;margin-bottom:8px}
+.sbox{padding:9px 12px;border-radius:var(--r3);font-weight:bold;text-align:center;margin-bottom:10px;font-size:13px}
+.s0{background:var(--lob);color:var(--lot);border:1px solid #a7f3d0}
+.s1{background:var(--mdb);color:var(--mdt);border:1px solid #fde68a}
+.s2{background:var(--hib);color:var(--hit);border:1px solid #fecaca}
+.rc{display:flex;align-items:center;gap:13px;background:#fff;border-radius:var(--r2);border-right:5px solid #cbd5e1;padding:10px 13px;margin-bottom:9px;box-shadow:var(--shs)}
+.g{width:70px;height:70px;flex-shrink:0;border-radius:50%;display:grid;place-items:center;position:relative;background:conic-gradient(var(--c) calc(var(--p)*1%),#e3ece8 0)}
+.g::before{content:'';position:absolute;inset:8px;border-radius:50%;background:#fff}
+.g b{position:relative;font-size:19px;color:var(--ct,var(--c))}
+.g-lg{width:92px;height:92px}
+.g-lg::before{inset:10px}
+.g-lg b{font-size:24px}
+.rc-tx{flex:1;min-width:0}
+.rc-name{font-weight:bold;font-size:14px;color:var(--inkh)}
+.sub{font-size:11.5px;color:var(--mut)}
+.badge{display:inline-flex;align-items:center;gap:4px;padding:2px 10px;border-radius:12px;font-size:11.5px;font-weight:bold;margin:4px 0;border:1px solid currentColor}
+.rc-pred{font-size:12.5px;font-weight:600}
+.rc-prob{font-size:11.5px;color:var(--mut)}
+.mb{margin-top:5px;padding:4px 12px;border:1px solid #9fcfbd;border-radius:8px;background:#f2faf6;color:var(--gd);font-size:12px;font-weight:600;cursor:pointer;min-height:30px}
+.mb:hover{background:#dff3ea}
+.foot{font-size:11.5px;color:var(--mut);line-height:1.7}
+.ov{display:none;position:fixed;inset:0;background:rgba(4,40,30,.52);z-index:80;align-items:center;justify-content:center;padding:14px}
+.ov.open{display:flex}
+.md{position:relative;background:#fff;border-radius:var(--r1);box-shadow:0 20px 50px rgba(0,0,0,.3);width:100%;max-width:460px;max-height:90%;overflow-y:auto;padding:20px 22px}
+.md-x{position:absolute;top:10px;left:12px;width:32px;height:32px;border:none;border-radius:50%;background:#eef4f1;color:var(--gd);font-size:14px;font-weight:bold;cursor:pointer}
+.md-x:hover{background:#d6ebe2}
+.md-k{font-size:11.5px;color:var(--tld);font-weight:600}
+.md-t{font-size:18px;font-weight:bold;color:var(--gd)}
+.md-s{font-size:12.5px;color:var(--mut);margin-bottom:8px}
+.md-h{font-size:13.5px;font-weight:bold;color:var(--tld);margin:10px 0 2px}
+.md p{font-size:13.5px;line-height:1.9}
+
+/* Demo tab */
+.demo-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:7px 12px;border-radius:var(--r2);background:var(--card);border:1px solid rgba(255,255,255,.9);box-shadow:var(--shs)}
+.demo-bar-r{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.demo-tag{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:14px;background:#fef3c7;color:#78350f;border:1px solid #f59e0b;font-size:11.5px;font-weight:bold}
+.demo-hint{font-size:12px;color:var(--mut)}
+.cmp-btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:5px 13px;border-radius:9px;border:1.5px solid #9fcfbd;background:#fff;color:var(--gd);font-size:12.5px;font-weight:bold;cursor:pointer}
+.cmp-btn:hover{background:#eef8f4}
+.cmp-btn[aria-pressed='true']{background:var(--gd);color:#fff;border-color:var(--gd)}
+.emp-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.emp-c{position:relative;display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:var(--r2);border:1.5px solid var(--bd);background:var(--card);box-shadow:var(--shs);cursor:pointer;text-align:right;width:100%}
+.emp-c:hover{border-color:#78c7ad;transform:translateY(-1px)}
+.emp-c[aria-checked='true']{border:2px solid var(--tl);background:var(--card2);box-shadow:0 5px 16px rgba(0,177,127,.18)}
+.emp-c[aria-checked='true']::after{content:'';position:absolute;inset:10px 2px 10px auto;width:4px;border-radius:4px;background:var(--tl)}
+.av{flex-shrink:0;border-radius:50%;display:grid;place-items:center}
+.emp-cm{flex:1;min-width:0}
+.emp-ct{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.emp-cn{font-weight:bold;font-size:13.5px;color:var(--inkh)}
+.emp-cs{font-size:11.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini-m{height:5px;border-radius:4px;background:#e3ece8;overflow:hidden;margin:4px 0 3px}
+.mini-f{height:100%;border-radius:4px}
+.emp-cf{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:11px;color:var(--mut)}
+.demo-grid{display:grid;grid-template-columns:1.7fr 1fr;gap:8px}
+.demo-grid .pan{height:clamp(330px,calc(100vh - 238px),520px)}
+.act-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 12px;border:none;border-radius:8px;background:linear-gradient(135deg,var(--gd),var(--tlb));color:#fff;font-size:12px;font-weight:bold;cursor:pointer;min-height:32px;white-space:nowrap}
+.act-btn:hover{filter:brightness(1.07)}
+.emp-hero{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:10px 12px;border-radius:var(--r2);background:linear-gradient(135deg,#f1faf6,#ffffff);border:1px solid var(--bdl);margin-bottom:10px}
+.emp-hero-id{display:flex;align-items:center;gap:11px;min-width:0}
+.emp-hero h2{font-size:16px;color:var(--inkh);line-height:1.3}
+.emp-hero-sub{font-size:12px;color:var(--mut)}
+.ten-pill{padding:4px 10px;border-radius:14px;background:#e7f3ee;color:var(--gd);font-size:11.5px;font-weight:bold;white-space:nowrap}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
+.kpi{background:#fff;border:1px solid var(--bdl);border-radius:var(--r3);padding:8px 10px;box-shadow:0 1px 4px rgba(4,80,58,.05)}
+.kpi-l{font-size:11px;color:var(--mut);font-weight:600}
+.kpi-v{font-size:15px;font-weight:bold;color:var(--inkh);margin-top:1px}
+.kpi-v.warn{color:var(--hit)}
+.d-secs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;align-items:start}
+.kv-list{display:flex;flex-direction:column;gap:5px}
+.kv{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:3px 0;border-bottom:1px dashed #e6f1ec;font-size:12px}
+.kv:last-child{border-bottom:none}
+.kv-k{color:var(--mut)}
+.kv-v{font-weight:600;color:var(--ink);display:inline-flex;align-items:center;gap:6px;text-align:left}
+.dots{display:inline-flex;gap:3px;align-items:center}
+.dot{width:7px;height:7px;border-radius:50%;background:#d6ebe2}
+.dot.on{background:var(--tl)}
+.res-top{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--bdl);border-radius:var(--r2);padding:10px 12px;margin-bottom:10px}
+.res-top-tx{flex:1;min-width:0}
+.avp{display:flex;flex-direction:column;gap:4px;margin-top:4px;font-size:12px}
+.avp-row{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.nf-box{background:#fff;border:1px solid var(--bdl);border-radius:var(--r2);padding:10px 12px;margin-top:4px}
+.nf-h{font-size:13px;font-weight:bold;color:var(--gd)}
+.nf-sub{font-size:11px;color:var(--mut);margin-bottom:7px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:14px;font-size:11.5px;font-weight:600;border:1px solid transparent}
+.chip.rk{background:#fff5f5;color:var(--hit);border-color:#fecaca}
+.chip.pr{background:#f0fdf4;color:var(--lot);border-color:#bbf7d0}
+
+/* Comparison section and Compare All */
+.cmp-all{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.cmp-card{background:var(--card2);border:1.5px solid var(--bd);border-radius:var(--r1);padding:11px 13px;box-shadow:var(--shs);display:flex;flex-direction:column;gap:8px}
+.cmp-card .sbox{min-height:48px;display:flex;align-items:center;justify-content:center}
+.cmp-card.sel{border:2px solid var(--tl);box-shadow:0 5px 16px rgba(0,177,127,.16)}
+.cmp-card-acts{display:flex;gap:6px;margin-top:auto;padding-top:4px}
+.cmp-card-acts button{flex:1;min-height:34px;font-size:12px}
+.cmp-sec{display:flex;flex-direction:column;gap:8px}
+.cmp-top{display:grid;grid-template-columns:1.05fr 1fr;gap:8px}
+.sub-card{padding:11px 14px;background:var(--card2)}
+.sub-h{font-size:14px;font-weight:bold;color:var(--gd);margin-bottom:2px}
+.sub-p{font-size:11.5px;color:var(--mut);margin-bottom:8px}
+.tbl-w{overflow-x:auto;max-width:100%}
+table.dt{width:100%;border-collapse:separate;border-spacing:0;font-size:12px}
+table.dt th,table.dt td{padding:7px 8px;border-bottom:1px solid #e4f0eb;text-align:right;vertical-align:middle}
+table.dt thead th{background:#edf7f3;color:var(--gd);font-weight:bold;white-space:nowrap}
+table.dt caption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.hm-row{cursor:pointer}
+.hm-row:hover td,.hm-row:hover th{background:#f4fbf8}
+.hm-row.sel th,.hm-row.sel td{background:#e9f8f2}
+.hm-row.sel th{border-right:4px solid var(--tl)}
+.hm-btn{background:none;border:none;color:var(--inkh);font-weight:bold;font-size:12.5px;cursor:pointer;text-align:right;padding:2px 0;display:flex;flex-direction:column;width:100%}
+.hm-btn span{font-size:11px;font-weight:normal;color:var(--mut)}
+.hm-c{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-width:68px;padding:4px 7px;border-radius:8px;font-weight:bold;font-size:12px;border:1px solid transparent}
+.hm-c small{font-size:10.5px;font-weight:600}
+.col-sel{background:#edf9f4!important;font-weight:bold}
+.diff-tag{display:inline-block;margin-right:5px;padding:1px 6px;border-radius:10px;font-size:10.5px;background:#fef3c7;color:#92400e;border:1px solid #f59e0b}
+.bc-wrap{display:flex;flex-direction:column;gap:6px}
+.bc-svg{width:100%;height:auto;display:block;max-height:225px}
+.bc-leg{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;font-size:11.5px;color:var(--mut)}
+.bc-leg-b{display:inline-flex;align-items:center;gap:5px;background:none;border:1px solid transparent;border-radius:12px;padding:2px 8px;cursor:pointer;color:var(--ink);font-size:11.5px}
+.bc-leg-b.sel{background:#e7f7f0;border-color:var(--tl);font-weight:bold}
+.sw{width:11px;height:11px;border-radius:3px;display:inline-block}
+.demo-foot{background:var(--card);border:1px solid var(--bdl);border-radius:var(--r2);padding:9px 13px;font-size:11.5px;color:var(--mut);line-height:1.75}
+
+@media(forced-colors:active){
+  .tab[aria-selected='true']{outline:2px solid Highlight}
+  .emp-c[aria-checked='true']{outline:2px solid Highlight}
+  .badge,.chip,.hm-c{border:1px solid CanvasText}
+}
+@media(max-width:820px){
+  html,body{height:auto;overflow:auto}
+  .app{height:auto}
+  #panel-demo{overflow:visible}
+  .main,.secs,.demo-grid,.d-secs,.cmp-top,.cmp-all{grid-template-columns:1fr}
+  .demo-grid .pan{height:auto}
+  .pan-b{overflow:visible}
+  .emp-strip{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .tab,.cmp-btn,.emp-c,.act-btn,.mb,.b1,.b2,.cs-btn,.hm-btn,.bc-leg-b{min-height:44px}
+}
+</style>
+</head>
+<body>
+<div class='app' id='app'>
+<header class='card hdr'>
+  <div class='hdr-id'>
+    <h1>تقدير خطورة ترك الموظف للعمل</h1>
+    <p>مقارنة نماذج التعلم الآلي واستكشاف حالات الموظفين</p>
+  </div>
+  <div class='hdr-r'>
+    <div class='tabs' role='tablist' aria-label='أوضاع العرض'>
+      <button type='button' class='tab' id='tab-demo' role='tab' aria-selected='true' tabindex='0'>الموظفون التجريبيون</button>
+      <button type='button' class='tab' id='tab-calc' role='tab' aria-selected='false' tabindex='-1'>حاسبة الخطورة</button>
+    </div>
+    <span class='srv' id='srv' aria-live='polite'><i></i><span id='srvt'>الخادم يستيقظ...</span></span>
+  </div>
+</header>
+
+<main class='tp' id='panel-demo' role='tabpanel' aria-labelledby='tab-demo'>
+  <div class='demo-bar'>
+    <div class='demo-bar-r'>
+      <span class='demo-tag'><span aria-hidden='true'>◆</span><span>بيانات تجريبية توضيحية</span></span>
+      <span class='demo-hint'>استعرض 3 موظفين بمستويات خطورة متدرجة فورًا دون انتظار الخادم</span>
+    </div>
+    <button type='button' class='cmp-btn' id='cmp-btn' aria-pressed='false'>مقارنة الجميع (3 موظفين)</button>
+  </div>
+  <div class='emp-strip' id='emp-strip' role='radiogroup' aria-label='اختيار موظف تجريبي'></div>
+  <div id='demo-stage'></div>
+  <section class='cmp-sec' aria-label='مقارنة الموظفين الثلاثة'>
+    <div class='cmp-top'>
+      <div class='card sub-card' id='hm-card'></div>
+      <div class='card sub-card' id='bc-card'></div>
+    </div>
+    <div class='card sub-card' id='attr-card'></div>
+  </section>
+  <footer class='demo-foot' id='demo-foot'>
+    تنبيه: القيم والنتائج في تبويب «الموظفون التجريبيون» أمثلة توضيحية لتجربة الواجهة وليست مخرجات حقيقية من النماذج؛ درجات النماذج الثلاثة غير قابلة للمقارنة المباشرة وليست احتمالات فعلية؛ والنتيجة مؤشر إرشادي وليست قرارًا نهائيًا.
+  </footer>
+</main>
+
+<div class='tp' id='panel-calc' role='tabpanel' aria-labelledby='tab-calc' hidden>
+  <div class='main'>
+    <div class='pan'><div class='pan-h'>بيانات الموظف</div><div class='pan-b'>
+      <div class='note'>إذا تركتَ حقلًا فارغًا يعبّئه الخادم بقيمة متوسطة وتقلّ الدقة. النتيجة ترتيب نسبي وليست حكمًا نهائيًا، والبيانات تجريبية.</div>
+      <div class='secs' id='secs'></div>
+    </div></div>
+    <div class='pan'><div class='pan-h'>النتائج</div><div class='pan-b'>
+      <div class='btns'><button type='button' class='b1' id='btn' onclick='run()'>احسب الخطورة</button><button type='button' class='b2' onclick='resetAll()'>إعادة القيم الافتراضية</button></div>
+      <div id='live-tag'></div><div id='st'></div><div id='summary'></div><div id='out'></div><div id='foot' class='foot'></div>
+    </div></div>
+  </div>
+</div>
+</div>
+
+<div class='ov' id='ov'><div class='md' id='md' role='dialog' aria-modal='true' aria-labelledby='md-title' tabindex='-1'></div></div>
+
+<script>
+var API='https://attrition-api-as1g.onrender.com';
+var RD='Research \u0026 Development';
+var sections=[
+{t:'البيانات الشخصية',keys:['Age','Gender','MaritalStatus','Education','EducationField','DistanceFromHome']},
+{t:'الوظيفة',keys:['Department','JobRole','JobLevel','BusinessTravel','OverTime','PerformanceRating']},
+{t:'الراتب والمكافآت',keys:['MonthlyIncome','DailyRate','HourlyRate','MonthlyRate','PercentSalaryHike','StockOptionLevel']},
+{t:'الرضا وبيئة العمل',keys:['EnvironmentSatisfaction','JobSatisfaction','JobInvolvement','RelationshipSatisfaction','WorkLifeBalance']},
+{t:'الخبرة والتطور',keys:['TotalWorkingYears','NumCompaniesWorked','YearsAtCompany','YearsInCurrentRole','YearsSinceLastPromotion','YearsWithCurrManager','TrainingTimesLastYear']}
+];
+var labels={
+Age:'العمر',Gender:'النوع',MaritalStatus:'الحالة الاجتماعية',Education:'المستوى التعليمي',
+EducationField:'مجال الدراسة',DistanceFromHome:'المسافة من المنزل',Department:'القسم',
+JobRole:'المسمى الوظيفي',JobLevel:'المستوى الوظيفي',BusinessTravel:'السفر للعمل',OverTime:'ساعات إضافية',
+PerformanceRating:'تقييم الأداء',MonthlyIncome:'الراتب الشهري',DailyRate:'المعدل اليومي',
+HourlyRate:'أجر الساعة',MonthlyRate:'المعدل الشهري',PercentSalaryHike:'نسبة زيادة الراتب',
+StockOptionLevel:'خيارات الأسهم',EnvironmentSatisfaction:'الرضا عن بيئة العمل',
+JobSatisfaction:'الرضا الوظيفي',JobInvolvement:'الانخراط الوظيفي',
+RelationshipSatisfaction:'الرضا عن العلاقات',WorkLifeBalance:'التوازن بين العمل والحياة',
+TotalWorkingYears:'سنوات الخبرة الكلية',NumCompaniesWorked:'عدد الشركات السابقة',
+YearsAtCompany:'سنوات في الشركة',YearsInCurrentRole:'سنوات في الدور الحالي',
+YearsSinceLastPromotion:'سنوات منذ آخر ترقية',YearsWithCurrManager:'سنوات مع المدير الحالي',
+TrainingTimesLastYear:'مرات التدريب العام الماضي'
+};
+var dep={Sales:'المبيعات','Human Resources':'الموارد البشرية'};
+dep[RD]='البحث والتطوير';
+var optLabels={
+Gender:{Female:'أنثى',Male:'ذكر'},
+MaritalStatus:{Single:'أعزب',Married:'متزوج',Divorced:'مطلّق'},
+BusinessTravel:{Travel_Rarely:'نادرًا',Travel_Frequently:'كثيرًا','Non-Travel':'لا يسافر'},
+OverTime:{Yes:'نعم',No:'لا'},
+Department:dep,
+EducationField:{'Life Sciences':'علوم حياتية',Medical:'طبي',Marketing:'تسويق','Technical Degree':'تقني','Human Resources':'موارد بشرية',Other:'أخرى'},
+JobRole:{'Sales Executive':'مدير مبيعات','Research Scientist':'باحث علمي','Laboratory Technician':'فني مختبر','Manufacturing Director':'مدير تصنيع','Healthcare Representative':'ممثل رعاية صحية',Manager:'مدير','Sales Representative':'ممثل مبيعات','Research Director':'مدير أبحاث','Human Resources':'موارد بشرية'}
+};
+var selOpts={
+Gender:['Female','Male'],
+MaritalStatus:['Single','Married','Divorced'],
+BusinessTravel:['Travel_Rarely','Travel_Frequently','Non-Travel'],
+OverTime:['Yes','No'],
+Department:['Sales',RD,'Human Resources'],
+EducationField:['Life Sciences','Medical','Marketing','Technical Degree','Human Resources','Other'],
+JobRole:['Sales Executive','Research Scientist','Laboratory Technician','Manufacturing Director','Healthcare Representative','Manager','Sales Representative','Research Director','Human Resources'],
+Education:['1','2','3','4','5'],
+JobLevel:['1','2','3','4','5'],
+PerformanceRating:['3','4'],
+StockOptionLevel:['0','1','2','3'],
+EnvironmentSatisfaction:['1','2','3','4'],
+JobSatisfaction:['1','2','3','4'],
+JobInvolvement:['1','2','3','4'],
+RelationshipSatisfaction:['1','2','3','4'],
+WorkLifeBalance:['1','2','3','4']
+};
+var numLabels={
+Education:{'1':'أقل من ثانوية','2':'ثانوية','3':'بكالوريوس','4':'ماجستير','5':'دكتوراه'},
+JobLevel:{'1':'مبتدئ','2':'متوسط','3':'أول','4':'أعلى','5':'قيادي'},
+PerformanceRating:{'3':'جيد','4':'ممتاز'},
+StockOptionLevel:{'0':'لا يوجد','1':'مستوى 1','2':'مستوى 2','3':'مستوى 3'},
+EnvironmentSatisfaction:{'1':'منخفض','2':'متوسط','3':'مرتفع','4':'مرتفع جدًا'},
+JobSatisfaction:{'1':'منخفض','2':'متوسط','3':'مرتفع','4':'مرتفع جدًا'},
+JobInvolvement:{'1':'منخفض','2':'متوسط','3':'مرتفع','4':'مرتفع جدًا'},
+RelationshipSatisfaction:{'1':'منخفض','2':'متوسط','3':'مرتفع','4':'مرتفع جدًا'},
+WorkLifeBalance:{'1':'سيئ','2':'مقبول','3':'جيد','4':'ممتاز'}
+};
+var defaults={
+Age:41,BusinessTravel:'Travel_Rarely',DailyRate:1102,Department:'Sales',
+DistanceFromHome:1,Education:'2',EducationField:'Life Sciences',
+EnvironmentSatisfaction:'2',Gender:'Female',HourlyRate:94,
+JobInvolvement:'3',JobLevel:'2',JobRole:'Sales Executive',
+JobSatisfaction:'4',MaritalStatus:'Single',MonthlyIncome:5993,
+MonthlyRate:19479,NumCompaniesWorked:8,OverTime:'Yes',
+PercentSalaryHike:11,PerformanceRating:'3',RelationshipSatisfaction:'1',
+StockOptionLevel:'0',TotalWorkingYears:8,TrainingTimesLastYear:0,
+WorkLifeBalance:'1',YearsAtCompany:6,YearsInCurrentRole:4,
+YearsSinceLastPromotion:0,YearsWithCurrManager:5
+};
+var DEMO=[
+{EmployeeNumber:1201,ActualAttrition:'No',Age:53,Gender:'Female',MaritalStatus:'Divorced',Education:2,EducationField:'Medical',DistanceFromHome:7,Department:RD,JobRole:'Manager',JobLevel:5,BusinessTravel:'Travel_Rarely',OverTime:'No',PerformanceRating:3,MonthlyIncome:18606,DailyRate:1223,HourlyRate:50,MonthlyRate:18640,PercentSalaryHike:18,StockOptionLevel:1,EnvironmentSatisfaction:4,JobSatisfaction:3,JobInvolvement:3,RelationshipSatisfaction:2,WorkLifeBalance:3,TotalWorkingYears:26,NumCompaniesWorked:3,YearsAtCompany:7,YearsInCurrentRole:7,YearsSinceLastPromotion:4,YearsWithCurrManager:7,TrainingTimesLastYear:6},
+{EmployeeNumber:1503,ActualAttrition:'No',Age:47,Gender:'Female',MaritalStatus:'Married',Education:3,EducationField:'Medical',DistanceFromHome:14,Department:'Sales',JobRole:'Sales Executive',JobLevel:2,BusinessTravel:'Travel_Rarely',OverTime:'Yes',PerformanceRating:3,MonthlyIncome:4591,DailyRate:571,HourlyRate:78,MonthlyRate:24200,PercentSalaryHike:17,StockOptionLevel:1,EnvironmentSatisfaction:3,JobSatisfaction:3,JobInvolvement:3,RelationshipSatisfaction:3,WorkLifeBalance:2,TotalWorkingYears:11,NumCompaniesWorked:3,YearsAtCompany:5,YearsInCurrentRole:4,YearsSinceLastPromotion:1,YearsWithCurrManager:2,TrainingTimesLastYear:4},
+{EmployeeNumber:959,ActualAttrition:'Yes',Age:19,Gender:'Male',MaritalStatus:'Single',Education:3,EducationField:'Other',DistanceFromHome:21,Department:'Sales',JobRole:'Sales Representative',JobLevel:1,BusinessTravel:'Travel_Rarely',OverTime:'Yes',PerformanceRating:3,MonthlyIncome:2121,DailyRate:419,HourlyRate:37,MonthlyRate:9947,PercentSalaryHike:13,StockOptionLevel:0,EnvironmentSatisfaction:4,JobSatisfaction:2,JobInvolvement:2,RelationshipSatisfaction:2,WorkLifeBalance:4,TotalWorkingYears:1,NumCompaniesWorked:1,YearsAtCompany:1,YearsInCurrentRole:0,YearsSinceLastPromotion:0,YearsWithCurrManager:0,TrainingTimesLastYear:3}
+];
+var DEMO_RESULTS={
+1201:{LogReg:{probability:0.12,risk_level:'Low',predicted_attrition:'No'},RandomForest:{probability:0.08,risk_level:'Low',predicted_attrition:'No'},XGBoost:{probability:0.05,risk_level:'Low',predicted_attrition:'No'}},
+1503:{LogReg:{probability:0.52,risk_level:'Medium',predicted_attrition:'Yes'},RandomForest:{probability:0.38,risk_level:'Medium',predicted_attrition:'No'},XGBoost:{probability:0.35,risk_level:'Medium',predicted_attrition:'No'}},
+959:{LogReg:{probability:0.86,risk_level:'High',predicted_attrition:'Yes'},RandomForest:{probability:0.71,risk_level:'High',predicted_attrition:'Yes'},XGBoost:{probability:0.93,risk_level:'High',predicted_attrition:'Yes'}}
+};
+var F=[];
+sections.forEach(function(s){F=F.concat(s.keys);});
+function E(t,c,x){var e=document.createElement(t);if(c){e.className=c;}if(x!=null){e.textContent=x;}return e;}
+function $(i){return document.getElementById(i);}
+function S(t,a,k){
+  var e=document.createElementNS('http://www.w3.org/2000/svg',t);
+  if(a){for(var p in a){if(a.hasOwnProperty(p)){e.setAttribute(p,a[p]);}}}
+  if(k){k.forEach(function(c){if(c){e.appendChild(c);}});}
+  return e;
+}
+function selText(k,v){
+  if(v===''||v==null){return '-- اختر --';}
+  return (optLabels[k]&&optLabels[k][v])||(numLabels[k]&&numLabels[k][v])||v;
+}
+function closeSel(){
+  var ls=document.querySelectorAll('.cs');
+  for(var i=0;i<ls.length;i++){
+    ls[i].classList.remove('open');
+    var b=ls[i].querySelector('.cs-btn');
+    if(b){b.setAttribute('aria-expanded','false');}
+  }
+}
+function setSel(k,v){
+  var w=$('cs_'+k);
+  w.querySelector('input').value=v;
+  w.querySelector('.cs-lbl').textContent=selText(k,v);
+  var it=w.querySelectorAll('.cs-item');
+  for(var i=0;i<it.length;i++){it[i].classList.toggle('sel',it[i].getAttribute('data-v')===v);}
+}
+function mkSel(k,lblId){
+  var w=E('div','cs');
+  w.id='cs_'+k;
+  var h=E('input');
+  h.type='hidden';
+  h.id='f_'+k;
+  var b=E('button','cs-btn');
+  b.type='button';
+  b.setAttribute('aria-labelledby',lblId);
+  b.setAttribute('aria-expanded','false');
+  b.appendChild(E('span','cs-lbl'));
+  b.appendChild(E('span','cs-caret','▼'));
+  var l=E('div','cs-list');
+  [''].concat(selOpts[k]).forEach(function(v){
+    var it=E('div','cs-item',selText(k,v));
+    it.setAttribute('data-v',v);
+    it.onclick=function(e){e.stopPropagation();setSel(k,v);closeSel();b.focus();};
+    l.appendChild(it);
+  });
+  b.onclick=function(e){
+    e.stopPropagation();
+    var was=w.classList.contains('open');
+    closeSel();
+    if(!was){w.classList.add('open');b.setAttribute('aria-expanded','true');}
+  };
+  w.appendChild(h);
+  w.appendChild(b);
+  w.appendChild(l);
+  return w;
+}
+function mkNum(k){
+  var el=E('input');
+  el.type='number';
+  el.id='f_'+k;
+  el.min='0';
+  return el;
+}
+function buildUI(){
+  var box=$('secs');
+  sections.forEach(function(sec){
+    var s=E('div','sec');
+    var t=E('div','sec-t');
+    t.appendChild(E('span','n'));
+    t.appendChild(E('span',null,sec.t));
+    s.appendChild(t);
+    var g=E('div','fg');
+    sec.keys.forEach(function(k){
+      var f=E('div','fi');
+      var lb=E('label',null,labels[k]);
+      lb.id='lbl_'+k;
+      if(!selOpts[k]){lb.setAttribute('for','f_'+k);}
+      f.appendChild(lb);
+      f.appendChild(selOpts[k]?mkSel(k,'lbl_'+k):mkNum(k));
+      g.appendChild(f);
+    });
+    s.appendChild(g);
+    box.appendChild(s);
+  });
+}
+function setAll(){
+  F.forEach(function(k){
+    var d=defaults[k]!=null?String(defaults[k]):'';
+    if(selOpts[k]){setSel(k,d);}else{$('f_'+k).value=d;}
+  });
+}
+buildUI();
+setAll();
+
+var lastFocus=null;
+function closeM(){
+  var ov=$('ov');
+  if(!ov.classList.contains('open')){return;}
+  ov.classList.remove('open');
+  $('app').removeAttribute('inert');
+  if(lastFocus&&typeof lastFocus.focus==='function'){lastFocus.focus();lastFocus=null;}
+}
+document.addEventListener('click',closeSel);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeSel();closeM();}});
+$('ov').addEventListener('click',function(e){if(e.target===this){closeM();}});
+function setSrv(){$('srv').className='srv ok';$('srvt').textContent='الخادم جاهز';}
+function wake(n){
+  fetch(API+'/').then(function(r){
+    if(r.ok){setSrv();}else{retry(n);}
+  }).catch(function(){retry(n);});
+}
+function retry(n){
+  if(n<24){setTimeout(function(){wake(n+1);},5000);}
+  else{$('srvt').textContent='الخادم لا يستجيب';}
+}
+wake(0);
+
+var liveSource='';
+function clearLiveTag(){
+  var lt=$('live-tag');
+  lt.textContent='';
+  lt.className='';
+}
+function resetAll(){
+  liveSource='';
+  clearLiveTag();
+  setAll();
+  ['st','out','summary','foot'].forEach(function(i){$(i).textContent='';});
+  $('summary').className='';
+}
+function sleep(ms){return new Promise(function(r){setTimeout(r,ms);});}
+var mNames={LogReg:'Logistic Regression',RandomForest:'Random Forest',XGBoost:'XGBoost'};
+var mShort={LogReg:'LogReg',RandomForest:'RF',XGBoost:'XGBoost'};
+var mSub={LogReg:'نموذج خطي أساسي',RandomForest:'مجموعة أشجار قرار',XGBoost:'تعزيز متدرّج للأشجار'};
+var lvlAr={High:'مرتفعة',Medium:'متوسطة',Low:'منخفضة'};
+var lvlClr={High:'#dc2626',Medium:'#d97706',Low:'#059669'};
+var lvlTx={High:'#991b1b',Medium:'#92400e',Low:'#065f46'};
+var lvlBg={High:'#fee2e2',Medium:'#fef3c7',Low:'#dcfce7'};
+var lvlIco={High:'▲',Medium:'◆',Low:'✓'};
+var modelInfo={
+LogReg:{
+what:'يشبه مديرًا يقيّم الموظف بجدول نقاط ثابت: لكل عامل نقاط ترفع احتمال ترك العمل أو تخفضه، وإذا بلغ المجموع حدًّا معينًا يتوقع أن يترك الموظف عمله. هو أسهل النماذج فهمًا، ونستخدمه مرجعًا نقارن به النموذجين الآخرين.',
+how:'يجمع هذه النقاط ويحوّل المجموع إلى رقم بين 0 و1. إذا تجاوز الرقم حدّ القرار يكون التوقع «سيترك»، وإلا يكون «سيستمر».'
+},
+RandomForest:{
+what:'يشبه لجنة من عشرات المقيّمين، يفحص كل منهم جانبًا مختلفًا من ملف الموظف. يلتقط العلاقات المعقدة بين العوامل، وهو أدق من مقيّم واحد لأن القرار يُبنى على رأي المجموعة.',
+how:'يطرح كل مقيّم أسئلة بسيطة بالتتابع، مثل: هل يعمل ساعات إضافية؟ هل رضاه منخفض؟ ثم يصل إلى رأيه. بعد ذلك تُحصى الآراء، فإذا قالت الأغلبية «سيترك» يُصنَّف الموظف كذلك.'
+},
+XGBoost:{
+what:'يشبه مقيّمًا يتعلم من أخطائه: التقييم الأول يخطئ في حالات معينة، فيركّز التقييم التالي عليها تحديدًا، وهكذا حتى تقل الأخطاء. يُعد من أقوى النماذج على البيانات الجدولية مثل بيانات الموظفين.',
+how:'يجمع نتائج كل هذه التقييمات في رقم واحد، فإذا بلغ حدّ القرار يتوقع «سيترك». شرحه أصعب من النموذجين الآخرين، لكن نتائجه غالبًا قوية.'
+}
+};
+function openM(n){
+  lastFocus=document.activeElement;
+  var i=modelInfo[n]||{what:'',how:''};
+  var m=$('md');
+  m.textContent='';
+  var x=E('button','md-x','✕');
+  x.type='button';
+  x.setAttribute('aria-label','إغلاق النافذة');
+  x.onclick=closeM;
+  m.appendChild(x);
+  m.appendChild(E('div','md-k','كيف يعمل هذا النموذج؟'));
+  var tt=E('div','md-t',mNames[n]||n);
+  tt.id='md-title';
+  m.appendChild(tt);
+  m.appendChild(E('div','md-s',mSub[n]||''));
+  m.appendChild(E('div','md-h','ماذا يفعل؟'));
+  m.appendChild(E('p',null,i.what));
+  m.appendChild(E('div','md-h','كيف يتخذ القرار؟'));
+  m.appendChild(E('p',null,i.how));
+  m.scrollTop=0;
+  $('app').setAttribute('inert','');
+  $('ov').classList.add('open');
+  x.focus();
+}
+function mkBadge(lvl){
+  var clr=lvlClr[lvl]||'#64748b';
+  var tx=lvlTx[lvl]||'#334155';
+  var bg=lvlBg[lvl]||'#f1f5f9';
+  var ico=lvlIco[lvl]||'•';
+  var bd=E('span','badge');
+  bd.style.color=tx;
+  bd.style.background=bg;
+  bd.style.borderColor=clr;
+  bd.appendChild(E('span',null,ico));
+  bd.appendChild(E('span',null,'خطورة '+(lvlAr[lvl]||'')));
+  return bd;
+}
+function mkGauge(sc,lvl,big,anim){
+  var clr=lvlClr[lvl]||'#64748b';
+  var ct=lvlTx[lvl]||clr;
+  var g=E('div',big?'g g-lg':'g');
+  g.style.setProperty('--c',clr);
+  g.style.setProperty('--ct',ct);
+  var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var doAnim=anim&&!rm;
+  var b=E('b',null,doAnim?'0':String(sc));
+  g.appendChild(b);
+  if(doAnim){
+    g.style.setProperty('--p',0);
+    var t0=null;
+    function step(ts){
+      if(!t0){t0=ts;}
+      var pr=Math.min(1,(ts-t0)/250);
+      var e=1-Math.pow(1-pr,3);
+      var cur=Math.round(sc*e);
+      g.style.setProperty('--p',cur);
+      b.textContent=String(cur);
+      if(pr<1){requestAnimationFrame(step);}
+    }
+    requestAnimationFrame(step);
+  }else{
+    g.style.setProperty('--p',sc);
+  }
+  return g;
+}
+function renderModelCards(box,res,anim){
+  box.textContent='';
+  Object.keys(res).forEach(function(n,i){
+    var m=res[n];
+    var clr=lvlClr[m.risk_level]||'#64748b';
+    var sc=Math.round(m.probability*100);
+    var c=E('div','rc');
+    c.style.borderRightColor=clr;
+    c.style.animationDelay=(i*0.1)+'s';
+    c.appendChild(mkGauge(sc,m.risk_level,false,anim));
+    var tx=E('div','rc-tx');
+    tx.appendChild(E('div','rc-name',mNames[n]||n));
+    tx.appendChild(E('div','sub',mSub[n]||''));
+    tx.appendChild(mkBadge(m.risk_level));
+    tx.appendChild(E('div','rc-pred','التوقع: '+(m.predicted_attrition==='Yes'?'سيترك العمل':'سيستمر في العمل')));
+    tx.appendChild(E('div','rc-prob','درجة الخطورة: '+sc+'% ('+sc+' من 100)'));
+    var b=E('button','mb','عن النموذج');
+    b.type='button';
+    b.onclick=function(){openM(n);};
+    tx.appendChild(b);
+    c.appendChild(tx);
+    box.appendChild(c);
+  });
+}
+function showRes(res){
+  var keys=Object.keys(res);
+  var yc=0;
+  keys.forEach(function(n){if(res[n].predicted_attrition==='Yes'){yc++;}});
+  var lt=$('live-tag');
+  lt.className='live-pill';
+  lt.textContent='● نتائج حية (Live) من الخادم'+(liveSource?' — '+liveSource:'');
+  var sm=$('summary');
+  sm.textContent=(yc>=2?'▲ ':(yc===1?'◆ ':'✓ '))+yc+' من 3 نماذج توقّعت ترك الموظف للعمل';
+  sm.className='sbox '+(yc>=2?'s2':(yc===1?'s1':'s0'));
+  renderModelCards($('out'),res,false);
+  $('foot').textContent='يقارن المستوى الموظف ببقية الموظفين داخل النموذج نفسه. يعتمد التوقع على حدّ القرار الخاص بكل نموذج، لذا قد يختلف عن المستوى. لا تقارن درجات النماذج ببعضها، فالدرجة ليست احتمالًا حقيقيًا.';
+}
+async function run(){
+  var data={};
+  F.forEach(function(k){
+    var v=$('f_'+k).value;
+    if(v===''){data[k]='';}
+    else if(!selOpts[k]||numLabels[k]){data[k]=Number(v);}
+    else{data[k]=v;}
+  });
+  var btn=$('btn');
+  btn.disabled=true;
+  clearLiveTag();
+  $('out').textContent='';
+  $('foot').textContent='';
+  $('summary').textContent='';
+  $('summary').className='';
+  var st=$('st');
+  st.textContent='';
+  var ld=E('div','ld');
+  var tb=E('div');
+  var lm=E('div','lm');
+  var lt=E('div','lt');
+  ld.appendChild(E('i','sp'));
+  tb.appendChild(lm);
+  tb.appendChild(lt);
+  ld.appendChild(tb);
+  st.appendChild(ld);
+  var t0=Date.now();
+  function tick(){
+    var s=Math.round((Date.now()-t0)/1000);
+    var m='جارٍ تحليل بيانات الموظف...';
+    if(s>=3){m='جارٍ تشغيل الخادم (الاستضافة مجانية وتنام عند عدم الاستخدام)...';}
+    if(s>=25){m='جارٍ تحميل النماذج الثلاثة...';}
+    if(s>=50){m='قاربنا على الانتهاء، شكرًا لصبرك...';}
+    lm.textContent=m;
+    lt.textContent='مضت '+s+' ثانية';
+  }
+  tick();
+  var iv=setInterval(tick,1000);
+  for(var i=0;i<12;i++){
+    try{
+      var ctl=new AbortController();
+      var t=setTimeout(function(){ctl.abort();},15000);
+      var r=await fetch(API+'/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),signal:ctl.signal});
+      clearTimeout(t);
+      if(r.ok){clearInterval(iv);setSrv();st.textContent='';showRes(await r.json());btn.disabled=false;return;}
+      if(r.status>=400&&r.status<500){clearInterval(iv);st.textContent='';st.appendChild(E('div','err','توجد قيمة غير صحيحة في الحقول.'));btn.disabled=false;return;}
+    }catch(e){}
+    await sleep(5000);
+  }
+  clearInterval(iv);
+  st.textContent='';
+  st.appendChild(E('div','err','لم يستجب الخادم. انتظر قليلًا ثم حاول مرة أخرى.'));
+  btn.disabled=false;
+}
+
+/* ===== Demo Employees Module ===== */
+var selIdx=0;
+var cmpMode=false;
+var demoSubs=['مستقر — قيادي','متوسط — ساعات إضافية','مرتفع — حديث التعيين'];
+var scaleKeys={EnvironmentSatisfaction:1,JobSatisfaction:1,JobInvolvement:1,RelationshipSatisfaction:1,WorkLifeBalance:1};
+
+function getRes(emp){return DEMO_RESULTS[emp.EmployeeNumber];}
+function empSummary(emp){
+  var res=getRes(emp);
+  var keys=Object.keys(res);
+  var yc=0,sum=0;
+  keys.forEach(function(n){
+    if(res[n].predicted_attrition==='Yes'){yc++;}
+    sum+=Math.round(res[n].probability*100);
+  });
+  var avg=Math.round(sum/keys.length);
+  var lvl=yc>=2?'High':(yc===1?'Medium':'Low');
+  return {res:res,keys:keys,yc:yc,avg:avg,lvl:lvl};
+}
+function mkAvatar(idx,lvl,sz){
+  var clr=lvlClr[lvl]||'#00825b';
+  var bg=lvlBg[lvl]||'#dcfce7';
+  var tx=lvlTx[lvl]||'#04503a';
+  var w=E('div','av');
+  w.style.width=sz+'px';
+  w.style.height=sz+'px';
+  w.style.background=bg;
+  w.style.border='2px solid '+clr;
+  var svg=S('svg',{width:String(sz-4),height:String(sz-4),viewBox:'0 0 36 36','aria-hidden':'true'},[
+    S('circle',{cx:'18',cy:'13',r:'5.5',fill:tx,opacity:'0.88'}),
+    S('path',{d:'M8 30c1.2-5.5 5.2-8.5 10-8.5s8.8 3 10 8.5',fill:tx,opacity:'0.88'}),
+    S('circle',{cx:'28',cy:'28',r:'7',fill:clr}),
+    (function(){var t=S('text',{x:'28',y:'31',fill:'#fff','font-size':'9','font-weight':'bold','text-anchor':'middle'});t.textContent=String(idx+1);return t;})()
+  ]);
+  w.appendChild(svg);
+  return w;
+}
+function fmtVal(k,v){
+  if(k==='MonthlyIncome'||k==='DailyRate'||k==='HourlyRate'||k==='MonthlyRate'){
+    return Number(v).toLocaleString('en-US');
+  }
+  if(k==='PercentSalaryHike'){return v+'%';}
+  return selOpts[k]?selText(k,String(v)):String(v);
+}
+function mkDots(v){
+  var d=E('span','dots');
+  d.setAttribute('aria-hidden','true');
+  var n=Number(v);
+  for(var i=1;i<=4;i++){d.appendChild(E('i',i<=n?'dot on':'dot'));}
+  return d;
+}
+function getFactors(e){
+  var rk=[],pr=[];
+  if(e.OverTime==='Yes'){rk.push('ساعات إضافية: نعم');}
+  else{pr.push('لا توجد ساعات إضافية');}
+  if(e.WorkLifeBalance<=2){rk.push('توازن العمل والحياة منخفض ('+e.WorkLifeBalance+'/4)');}
+  else{pr.push('توازن جيد بين العمل والحياة ('+e.WorkLifeBalance+'/4)');}
+  if(e.JobSatisfaction<=2){rk.push('الرضا الوظيفي منخفض ('+e.JobSatisfaction+'/4)');}
+  if(e.EnvironmentSatisfaction>=4){pr.push('رضا بيئة العمل مرتفع جدًا (4/4)');}
+  else if(e.EnvironmentSatisfaction<=2){rk.push('رضا بيئة العمل منخفض ('+e.EnvironmentSatisfaction+'/4)');}
+  if(e.JobInvolvement<=2){rk.push('الانخراط الوظيفي منخفض ('+e.JobInvolvement+'/4)');}
+  if(e.RelationshipSatisfaction<=2){rk.push('رضا العلاقات منخفض ('+e.RelationshipSatisfaction+'/4)');}
+  if(e.DistanceFromHome>=15){rk.push('مسافة تنقل بعيدة ('+e.DistanceFromHome+' كم)');}
+  if(e.YearsSinceLastPromotion>=4){rk.push('لم يُرقَّ منذ '+e.YearsSinceLastPromotion+' سنوات');}
+  else if(e.YearsSinceLastPromotion<=1&&e.YearsAtCompany>=3){pr.push('ترقية حديثة (منذ '+e.YearsSinceLastPromotion+' سنة)');}
+  if(e.MonthlyIncome>=10000||e.JobLevel>=4){pr.push('دخل ومستوى وظيفي مرتفع');}
+  else if(e.MonthlyIncome<=3000||e.JobLevel===1){rk.push('دخل ومستوى وظيفي مبتدئ');}
+  if(e.YearsAtCompany>=5){pr.push('استقرار بالشركة ('+e.YearsAtCompany+' سنوات)');}
+  else if(e.YearsAtCompany<=2){rk.push('مدة خدمة قصيرة ('+e.YearsAtCompany+' سنة)');}
+  if(e.TotalWorkingYears>=10){pr.push('خبرة مهنية طويلة ('+e.TotalWorkingYears+' سنة)');}
+  if(e.Age<=25){rk.push('فئة عمرية شابة ('+e.Age+' سنة)');}
+  return {rk:rk,pr:pr};
+}
+function actualVsPred(emp,sm){
+  var actYes=emp.ActualAttrition==='Yes';
+  var actTxt=actYes?'ترك العمل (Yes)':'استمر (No)';
+  var consYes=sm.yc>=2;
+  var consTxt=consYes?'ترك العمل ('+sm.yc+'/3)':'استمرار ('+sm.yc+'/3)';
+  var cls='s0',ico='✓',lbl='تطابق تام';
+  if(actYes!==consYes){cls='s2';ico='✕';lbl='عدم تطابق';}
+  else if(!actYes&&sm.yc===1){cls='s1';ico='◆';lbl='تطابق جزئي (تباين نموذج)';}
+  return {actTxt:actTxt,consTxt:consTxt,cls:cls,ico:ico,lbl:lbl};
+}
+function analyzeLive(idx){
+  var emp=DEMO[idx];
+  F.forEach(function(k){
+    var v=emp[k]!=null?String(emp[k]):'';
+    if(selOpts[k]){setSel(k,v);}else{$('f_'+k).value=v;}
+  });
+  liveSource='موظف '+(idx+1)+' (#'+emp.EmployeeNumber+')';
+  setTab('calc',false);
+  run();
+}
+function renderStrip(){
+  var box=$('emp-strip');
+  box.textContent='';
+  DEMO.forEach(function(emp,idx){
+    var sm=empSummary(emp);
+    var sel=idx===selIdx;
+    var b=E('button','emp-c');
+    b.type='button';
+    b.setAttribute('role','radio');
+    b.setAttribute('aria-checked',sel?'true':'false');
+    b.setAttribute('tabindex',sel?'0':'-1');
+    b.appendChild(mkAvatar(idx,sm.lvl,42));
+    var m=E('div','emp-cm');
+    var top=E('div','emp-ct');
+    top.appendChild(E('span','emp-cn','موظف '+(idx+1)));
+    top.appendChild(mkBadge(sm.lvl));
+    m.appendChild(top);
+    m.appendChild(E('div','emp-cs',selText('JobRole',emp.JobRole)+' • '+selText('Department',emp.Department)));
+    var bar=E('div','mini-m');
+    var fill=E('div','mini-f');
+    fill.style.width=sm.avg+'%';
+    fill.style.background=lvlClr[sm.lvl];
+    bar.appendChild(fill);
+    m.appendChild(bar);
+    var ft=E('div','emp-cf');
+    ft.appendChild(E('span',null,demoSubs[idx]));
+    ft.appendChild(E('span',null,sm.yc+' من 3 نماذج تتوقع الترك'));
+    m.appendChild(ft);
+    b.appendChild(m);
+    b.onclick=function(){selectEmp(idx);};
+    box.appendChild(b);
+  });
+}
+function renderSingle(){
+  var stg=$('demo-stage');
+  stg.textContent='';
+  var emp=DEMO[selIdx];
+  var sm=empSummary(emp);
+  var grid=E('div','demo-grid');
+
+  /* Left/Right Panel 1: Employee Info */
+  var p1=E('div','pan');
+  var h1=E('div','pan-h');
+  h1.appendChild(E('span',null,'معلومات الموظف'));
+  var lb=E('button','act-btn','تحليل مباشر بالنموذج');
+  lb.type='button';
+  lb.onclick=function(){analyzeLive(selIdx);};
+  h1.appendChild(lb);
+  p1.appendChild(h1);
+
+  var b1=E('div','pan-b');
+  var hero=E('div','emp-hero');
+  var hid=E('div','emp-hero-id');
+  hid.appendChild(mkAvatar(selIdx,sm.lvl,48));
+  var htx=E('div');
+  htx.appendChild(E('h2',null,'موظف '+(selIdx+1)+' — '+selText('JobRole',emp.JobRole)));
+  htx.appendChild(E('div','emp-hero-sub','الرقم الوظيفي #'+emp.EmployeeNumber+' • '+selText('Department',emp.Department)+' • '+demoSubs[selIdx]));
+  hid.appendChild(htx);
+  hero.appendChild(hid);
+  hero.appendChild(E('span','ten-pill',emp.YearsAtCompany+' سنوات بالشركة • '+emp.TotalWorkingYears+' سنة خبرة'));
+  b1.appendChild(hero);
+
+  var kpis=E('div','kpis');
+  [
+    {l:'العمر',v:emp.Age+' سنة',w:false},
+    {l:'الراتب الشهري',v:fmtVal('MonthlyIncome',emp.MonthlyIncome),w:false},
+    {l:'سنوات في الشركة',v:emp.YearsAtCompany+' سنوات',w:false},
+    {l:'ساعات إضافية',v:selText('OverTime',emp.OverTime),w:emp.OverTime==='Yes'}
+  ].forEach(function(k){
+    var c=E('div','kpi');
+    c.appendChild(E('div','kpi-l',k.l));
+    c.appendChild(E('div',k.w?'kpi-v warn':'kpi-v',k.v));
+    kpis.appendChild(c);
+  });
+  b1.appendChild(kpis);
+
+  var dsecs=E('div','d-secs');
+  sections.forEach(function(sec){
+    var sc=E('div','sec');
+    var st=E('div','sec-t');
+    st.appendChild(E('span','n'));
+    st.appendChild(E('span',null,sec.t));
+    sc.appendChild(st);
+    var kl=E('div','kv-list');
+    sec.keys.forEach(function(k){
+      var row=E('div','kv');
+      row.appendChild(E('span','kv-k',labels[k]));
+      var val=E('span','kv-v');
+      if(scaleKeys[k]){val.appendChild(mkDots(emp[k]));}
+      val.appendChild(E('span',null,fmtVal(k,emp[k])));
+      row.appendChild(val);
+      kl.appendChild(row);
+    });
+    sc.appendChild(kl);
+    dsecs.appendChild(sc);
+  });
+  b1.appendChild(dsecs);
+  p1.appendChild(b1);
+
+  /* Panel 2: Model Results */
+  var p2=E('div','pan');
+  var h2=E('div','pan-h');
+  h2.appendChild(E('span',null,'نتائج النماذج (بيانات تجريبية)'));
+  p2.appendChild(h2);
+
+  var b2=E('div','pan-b');
+  var sbox=E('div','sbox '+(sm.yc>=2?'s2':(sm.yc===1?'s1':'s0')));
+  sbox.textContent=lvlIco[sm.lvl]+' '+sm.yc+' من 3 نماذج توقّعت الترك — خطورة إجمالية '+lvlAr[sm.lvl];
+  b2.appendChild(sbox);
+
+  var avp=actualVsPred(emp,sm);
+  var rtop=E('div','res-top');
+  rtop.appendChild(mkGauge(sm.avg,sm.lvl,true,true));
+  var rtx=E('div','res-top-tx');
+  rtx.appendChild(E('div','rc-name','المؤشر التوضيحي العام: '+sm.avg+'%'));
+  rtx.appendChild(E('div','sub','متوسط غير موزون لدرجات النماذج الثلاثة (توضيحي)'));
+  var avpBox=E('div','avp');
+  var row1=E('div','avp-row');
+  row1.appendChild(E('span',null,'الفعلي بالملف: '));
+  row1.appendChild(E('strong',null,avp.actTxt));
+  row1.appendChild(E('span',null,'| إجماع النماذج: '));
+  row1.appendChild(E('strong',null,avp.consTxt));
+  avpBox.appendChild(row1);
+  var mb=E('span','badge');
+  mb.className='badge '+avp.cls;
+  mb.textContent=avp.ico+' '+avp.lbl;
+  var row2=E('div','avp-row');
+  row2.appendChild(mb);
+  avpBox.appendChild(row2);
+  rtx.appendChild(avpBox);
+  rtop.appendChild(rtx);
+  b2.appendChild(rtop);
+
+  var mlist=E('div');
+  renderModelCards(mlist,sm.res,true);
+  b2.appendChild(mlist);
+
+  var nf=E('div','nf-box');
+  nf.appendChild(E('div','nf-h','ملاحظات بارزة من البيانات'));
+  nf.appendChild(E('div','nf-sub','ملاحظات مبنية على قواعد في البيانات وليست تفسيرًا لقرار النموذج (Rule-based, NOT model explanations)'));
+  var fac=getFactors(emp);
+  var ch=E('div','chips');
+  fac.rk.forEach(function(t){ch.appendChild(E('span','chip rk','▲ '+t));});
+  fac.pr.forEach(function(t){ch.appendChild(E('span','chip pr','✓ '+t));});
+  nf.appendChild(ch);
+  b2.appendChild(nf);
+
+  p2.appendChild(b2);
+  grid.appendChild(p1);
+  grid.appendChild(p2);
+  stg.appendChild(grid);
+}
+function renderCompareAll(){
+  var stg=$('demo-stage');
+  stg.textContent='';
+  var wrap=E('div','cmp-all');
+  DEMO.forEach(function(emp,idx){
+    var sm=empSummary(emp);
+    var avp=actualVsPred(emp,sm);
+    var fac=getFactors(emp);
+    var c=E('div',idx===selIdx?'cmp-card sel':'cmp-card');
+    var hd=E('div','emp-hero');
+    hd.style.marginBottom='0';
+    var hid=E('div','emp-hero-id');
+    hid.appendChild(mkAvatar(idx,sm.lvl,40));
+    var htx=E('div');
+    htx.appendChild(E('h2',null,'موظف '+(idx+1)+' (#'+emp.EmployeeNumber+')'));
+    htx.appendChild(E('div','emp-hero-sub',selText('JobRole',emp.JobRole)+' • '+selText('Department',emp.Department)));
+    hid.appendChild(htx);
+    hd.appendChild(hid);
+    hd.appendChild(mkBadge(sm.lvl));
+    c.appendChild(hd);
+
+    var sb=E('div','sbox '+(sm.yc>=2?'s2':(sm.yc===1?'s1':'s0')));
+    sb.style.marginBottom='0';
+    sb.textContent=lvlIco[sm.lvl]+' '+sm.yc+' من 3 نماذج توقّعت الترك • الفعلي: '+(emp.ActualAttrition==='Yes'?'ترك':'استمر')+' ('+avp.ico+' '+avp.lbl+')';
+    c.appendChild(sb);
+
+    var kl=E('div','kv-list');
+    sm.keys.forEach(function(n){
+      var m=sm.res[n];
+      var sc=Math.round(m.probability*100);
+      var row=E('div','kv');
+      row.appendChild(E('span','kv-k',mNames[n]));
+      var vv=E('span','kv-v');
+      var b=E('span','badge');
+      b.style.margin='0';
+      b.style.color=lvlTx[m.risk_level];
+      b.style.background=lvlBg[m.risk_level];
+      b.style.borderColor=lvlClr[m.risk_level];
+      b.textContent=sc+'% • '+(m.predicted_attrition==='Yes'?'سيترك':'سيستمر');
+      vv.appendChild(b);
+      var ib=E('button','mb','؟');
+      ib.type='button';
+      ib.style.margin='0';
+      ib.style.padding='2px 10px';
+      ib.style.minWidth='34px';
+      ib.setAttribute('aria-label','عن نموذج '+mNames[n]);
+      ib.onclick=function(){openM(n);};
+      vv.appendChild(ib);
+      row.appendChild(vv);
+      kl.appendChild(row);
+    });
+    [
+      ['العمر / الخبرة',emp.Age+' سنة • '+emp.YearsAtCompany+' سنوات بالشركة'],
+      ['الراتب / ساعات إضافية',fmtVal('MonthlyIncome',emp.MonthlyIncome)+' • '+selText('OverTime',emp.OverTime)]
+    ].forEach(function(p){
+      var row=E('div','kv');
+      row.appendChild(E('span','kv-k',p[0]));
+      row.appendChild(E('span','kv-v',p[1]));
+      kl.appendChild(row);
+    });
+    c.appendChild(kl);
+
+    var ch=E('div','chips');
+    fac.rk.slice(0,2).forEach(function(t){ch.appendChild(E('span','chip rk','▲ '+t));});
+    fac.pr.slice(0,2).forEach(function(t){ch.appendChild(E('span','chip pr','✓ '+t));});
+    c.appendChild(ch);
+
+    var acts=E('div','cmp-card-acts');
+    var bDet=E('button','b2','عرض التفاصيل');
+    bDet.type='button';
+    bDet.onclick=function(){cmpMode=false;$('cmp-btn').setAttribute('aria-pressed','false');selectEmp(idx);};
+    var bLiv=E('button','act-btn','تحليل مباشر');
+    bLiv.type='button';
+    bLiv.onclick=function(){analyzeLive(idx);};
+    acts.appendChild(bDet);
+    acts.appendChild(bLiv);
+    c.appendChild(acts);
+    wrap.appendChild(c);
+  });
+  stg.appendChild(wrap);
+}
+function renderHeatmap(){
+  var card=$('hm-card');
+  card.textContent='';
+  card.appendChild(E('div','sub-h','مصفوفة المقارنة الحرارية (الموظف × النموذج)'));
+  card.appendChild(E('div','sub-p','انقر على أي صف لاختيار الموظف ومقارنة درجاته عبر النماذج'));
+  var tw=E('div','tbl-w');
+  var tb=E('table','dt');
+  var cap=E('caption',null,'جدول مقارنة درجات الخطورة للموظفين الثلاثة عبر النماذج الثلاثة');
+  tb.appendChild(cap);
+  var thd=E('thead');
+  var hr=E('tr');
+  ['الموظف','LogReg','Random Forest','XGBoost','الفعلي'].forEach(function(h){
+    var th=E('th',null,h);
+    th.setAttribute('scope','col');
+    hr.appendChild(th);
+  });
+  thd.appendChild(hr);
+  tb.appendChild(thd);
+  var tbd=E('tbody');
+  DEMO.forEach(function(emp,idx){
+    var sm=empSummary(emp);
+    var tr=E('tr',idx===selIdx?'hm-row sel':'hm-row');
+    tr.onclick=function(){selectEmp(idx);};
+    var th=E('th');
+    th.setAttribute('scope','row');
+    var bt=E('button','hm-btn');
+    bt.type='button';
+    bt.setAttribute('aria-current',idx===selIdx?'true':'false');
+    bt.appendChild(document.createTextNode((idx===selIdx?'◄ ':'')+'موظف '+(idx+1)));
+    bt.appendChild(E('span',null,selText('JobRole',emp.JobRole)));
+    bt.onclick=function(e){e.stopPropagation();selectEmp(idx);};
+    th.appendChild(bt);
+    tr.appendChild(th);
+    sm.keys.forEach(function(n){
+      var m=sm.res[n];
+      var sc=Math.round(m.probability*100);
+      var td=E('td');
+      var cell=E('span','hm-c');
+      cell.style.color=lvlTx[m.risk_level];
+      cell.style.background=lvlBg[m.risk_level];
+      cell.style.borderColor=lvlClr[m.risk_level];
+      cell.appendChild(document.createTextNode(sc+'%'));
+      cell.appendChild(E('small',null,lvlIco[m.risk_level]+' '+(m.predicted_attrition==='Yes'?'سيترك':'سيستمر')));
+      td.appendChild(cell);
+      tr.appendChild(td);
+    });
+    var tda=E('td');
+    var act=E('span','chip '+(emp.ActualAttrition==='Yes'?'rk':'pr'),emp.ActualAttrition==='Yes'?'▲ ترك العمل':'✓ استمر');
+    tda.appendChild(act);
+    tr.appendChild(tda);
+    tbd.appendChild(tr);
+  });
+  tb.appendChild(tbd);
+  tw.appendChild(tb);
+  card.appendChild(tw);
+}
+function renderBars(){
+  var card=$('bc-card');
+  card.textContent='';
+  card.appendChild(E('div','sub-h','مقارنة درجات النماذج مجمّعة'));
+  card.appendChild(E('div','sub-p','إبراز الموظف المختار حاليًا عبر النماذج الثلاثة (توضيحي)'));
+  var wrap=E('div','bc-wrap');
+  var W=460,H=210,pl=44,pr=12,pt=20,pb=30,cw=W-pl-pr,ch=H-pt-pb;
+  var svg=S('svg',{class:'bc-svg',viewBox:'0 0 '+W+' '+H,role:'img','aria-labelledby':'bc-t'});
+  var tit=S('title',{id:'bc-t'});
+  tit.textContent='رسم بياني مجمّع لدرجات الخطورة للموظفين الثلاثة';
+  svg.appendChild(tit);
+  [0,25,50,75,100].forEach(function(pct){
+    var y=pt+ch-(pct/100)*ch;
+    svg.appendChild(S('line',{x1:pl,y1:y,x2:W-pr,y2:y,stroke:pct===0?'#94b8aa':'#e3efe9','stroke-width':'1','stroke-dasharray':pct===0?'':'3 3'}));
+    var tx=S('text',{x:pl-6,y:y+3,'text-anchor':'end',fill:'#456558','font-size':'10'});
+    tx.textContent=pct+'%';
+    svg.appendChild(tx);
+  });
+  var models=['LogReg','RandomForest','XGBoost'];
+  var empClrs=['#059669','#d97706','#dc2626'];
+  var gw=cw/models.length;
+  var bw=24,gap=8;
+  models.forEach(function(mn,gi){
+    var gx=pl+gi*gw+gw/2;
+    var gl=S('text',{x:gx,y:H-8,'text-anchor':'middle',fill:'#0b2a1f','font-size':'11.5','font-weight':'bold'});
+    gl.textContent=mNames[mn];
+    svg.appendChild(gl);
+    var startX=gx-(3*bw+2*gap)/2;
+    DEMO.forEach(function(emp,ei){
+      var sc=Math.round(getRes(emp)[mn].probability*100);
+      var bh=Math.max(4,(sc/100)*ch);
+      var bx=startX+ei*(bw+gap);
+      var by=pt+ch-bh;
+      var sel=ei===selIdx;
+      var rect=S('rect',{
+        x:bx,y:by,width:bw,height:bh,rx:'4',
+        fill:empClrs[ei],opacity:sel?'1':'0.52',
+        stroke:sel?'#04503a':'none','stroke-width':sel?'2':'0',
+        style:'cursor:pointer'
+      });
+      rect.onclick=function(){selectEmp(ei);};
+      svg.appendChild(rect);
+      var vt=S('text',{x:bx+bw/2,y:by-4,'text-anchor':'middle',fill:sel?'#04503a':'#456558','font-size':sel?'10.5':'9.5','font-weight':sel?'bold':'normal'});
+      vt.textContent=sc+'%';
+      svg.appendChild(vt);
+    });
+  });
+  wrap.appendChild(svg);
+  var leg=E('div','bc-leg');
+  DEMO.forEach(function(emp,ei){
+    var b=E('button',ei===selIdx?'bc-leg-b sel':'bc-leg-b');
+    b.type='button';
+    var sw=E('i','sw');
+    sw.style.background=empClrs[ei];
+    b.appendChild(sw);
+    b.appendChild(E('span',null,'موظف '+(ei+1)+' ('+lvlAr[empSummary(emp).lvl]+')'));
+    b.onclick=function(){selectEmp(ei);};
+    leg.appendChild(b);
+  });
+  wrap.appendChild(leg);
+  card.appendChild(wrap);
+}
+function renderAttrTable(){
+  var card=$('attr-card');
+  card.textContent='';
+  card.appendChild(E('div','sub-h','مقارنة أبرز الخصائص جنبًا إلى جنب'));
+  card.appendChild(E('div','sub-p','الاختلافات الجوهرية بين الموظفين الثلاثة مميّزة بعلامات توضيحية'));
+  var tw=E('div','tbl-w');
+  tw.setAttribute('tabindex','0');
+  tw.setAttribute('role','region');
+  tw.setAttribute('aria-label','جدول مقارنة خصائص الموظفين');
+  var tb=E('table','dt');
+  tb.appendChild(E('caption',null,'مقارنة أبرز خصائص الموظفين التجريبيين'));
+  var thd=E('thead');
+  var hr=E('tr');
+  var h0=E('th',null,'الخاصية');h0.setAttribute('scope','col');hr.appendChild(h0);
+  DEMO.forEach(function(emp,idx){
+    var th=E('th',idx===selIdx?'col-sel':'','موظف '+(idx+1)+(idx===selIdx?' (محدد)':''));
+    th.setAttribute('scope','col');
+    hr.appendChild(th);
+  });
+  thd.appendChild(hr);
+  tb.appendChild(thd);
+  var tbd=E('tbody');
+  var rows=[
+    {k:'Age',tag:function(e){return e.Age===53?'الأكبر':(e.Age===19?'الأصغر':'');}},
+    {k:'JobRole',tag:function(){return '';}},
+    {k:'MonthlyIncome',tag:function(e){return e.MonthlyIncome===18606?'الأعلى':(e.MonthlyIncome===2121?'الأقل':'');}},
+    {k:'OverTime',tag:function(e){return e.OverTime==='Yes'?'ضغط عمل':'';}},
+    {k:'WorkLifeBalance',tag:function(e){return e.WorkLifeBalance<=2?'منخفض':'';}},
+    {k:'YearsAtCompany',tag:function(e){return e.YearsAtCompany===1?'الأقصر':(e.YearsAtCompany===7?'الأطول':'');}},
+    {k:'DistanceFromHome',tag:function(e){return e.DistanceFromHome>=15?'بعيد':'';}},
+    {k:'JobSatisfaction',tag:function(e){return e.JobSatisfaction<=2?'منخفض':'';}}
+  ];
+  rows.forEach(function(r){
+    var tr=E('tr');
+    var th=E('th',null,labels[r.k]);
+    th.setAttribute('scope','row');
+    tr.appendChild(th);
+    DEMO.forEach(function(emp,idx){
+      var td=E('td',idx===selIdx?'col-sel':'');
+      td.appendChild(document.createTextNode(fmtVal(r.k,emp[r.k])));
+      var tg=r.tag(emp);
+      if(tg){td.appendChild(E('span','diff-tag',tg));}
+      tr.appendChild(td);
+    });
+    tbd.appendChild(tr);
+  });
+  tb.appendChild(tbd);
+  tw.appendChild(tb);
+  card.appendChild(tw);
+}
+function renderDemo(){
+  renderStrip();
+  if(cmpMode){renderCompareAll();}else{renderSingle();}
+  renderHeatmap();
+  renderBars();
+  renderAttrTable();
+}
+function selectEmp(idx){
+  selIdx=idx;
+  renderDemo();
+}
+
+$('emp-strip').addEventListener('keydown',function(e){
+  var k=e.key;
+  var nxt=-1;
+  if(k==='ArrowLeft'||k==='ArrowDown'){nxt=(selIdx+1)%DEMO.length;}
+  else if(k==='ArrowRight'||k==='ArrowUp'){nxt=(selIdx-1+DEMO.length)%DEMO.length;}
+  else if(k==='Home'){nxt=0;}
+  else if(k==='End'){nxt=DEMO.length-1;}
+  if(nxt>=0){
+    e.preventDefault();
+    selectEmp(nxt);
+    var btns=$('emp-strip').querySelectorAll('[role=radio]');
+    if(btns[nxt]){btns[nxt].focus();}
+  }
+});
+$('cmp-btn').onclick=function(){
+  cmpMode=!cmpMode;
+  this.setAttribute('aria-pressed',cmpMode?'true':'false');
+  renderDemo();
+};
+
+var tabBtns=[$('tab-demo'),$('tab-calc')];
+var tabPanels=[$('panel-demo'),$('panel-calc')];
+function setTab(which,focusTab){
+  var idx=which==='calc'?1:0;
+  tabBtns.forEach(function(b,i){
+    var on=i===idx;
+    b.setAttribute('aria-selected',on?'true':'false');
+    b.setAttribute('tabindex',on?'0':'-1');
+    tabPanels[i].hidden=!on;
+  });
+  if(focusTab){tabBtns[idx].focus();}
+}
+tabBtns.forEach(function(b,i){
+  b.onclick=function(){setTab(i===1?'calc':'demo',false);};
+  b.addEventListener('keydown',function(e){
+    var k=e.key,nxt=-1;
+    if(k==='ArrowLeft'){nxt=(i+1)%2;}
+    else if(k==='ArrowRight'){nxt=(i+1)%2;}
+    else if(k==='Home'){nxt=0;}
+    else if(k==='End'){nxt=1;}
+    if(nxt>=0){e.preventDefault();setTab(nxt===1?'calc':'demo',true);}
+  });
+});
+
+renderDemo();
+</script>
+</body>
+</html>

@@ -1,0 +1,413 @@
+Attrition Page = 
+"<iframe style='width:100%;height:100vh;border:0' srcdoc=""<!DOCTYPE html>
+<html lang='ar' dir='rtl'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>تقدير خطورة ترك الموظف</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;scrollbar-width:thin;scrollbar-color:#7fc9b0 transparent}
+button,input{font-family:inherit}
+html,body{height:100%;overflow:hidden;background:transparent}
+body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:#0b2a1f;font-size:13px;line-height:1.6}
+.app{height:100%;display:flex;flex-direction:column;gap:8px;padding:8px 10px}
+.card,.pan{background:rgba(255,255,255,.76);border:1px solid rgba(255,255,255,.9);border-radius:14px;box-shadow:0 2px 12px rgba(4,80,58,.12)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;border-right:5px solid #00b17f}
+.hdr h1{font-size:21px;color:#0b1f17;line-height:1.35}
+.hdr p{font-size:12px;color:#0a452f}
+.srv{display:inline-flex;align-items:center;gap:7px;padding:5px 14px;border-radius:20px;background:#04503a;color:#fff;font-size:12px;white-space:nowrap}
+.srv i{width:9px;height:9px;border-radius:50%;background:#f59e0b;animation:pd 1.2s infinite}
+.srv.ok i{background:#4ade80;animation:none}
+@keyframes pd{0%{box-shadow:0 0 0 0 rgba(245,158,11,.7)}100%{box-shadow:0 0 0 9px rgba(245,158,11,0)}}
+.main{flex:1;min-height:0;display:grid;grid-template-columns:1.7fr 1fr;gap:8px}
+.pan{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.pan-h{padding:10px 16px 8px;font-size:15px;font-weight:bold;color:#04503a;border-bottom:1px solid rgba(4,80,58,.1)}
+.pan-b{flex:1;min-height:0;overflow-y:auto;padding:10px 14px}
+.note{background:#fff8e6;border-right:4px solid #e0a526;border-radius:8px;padding:7px 12px;font-size:12px;color:#7a5200;margin-bottom:10px}
+.secs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;align-items:start}
+.sec{background:rgba(255,255,255,.7);border:1px solid #d6ebe2;border-radius:12px;padding:10px 12px}
+.sec-t{display:flex;align-items:center;gap:8px;font-weight:bold;font-size:14px;color:#04503a;margin-bottom:8px}
+.n{width:8px;height:18px;border-radius:4px;background:linear-gradient(180deg,#00b17f,#04503a)}
+.fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:8px}
+.fi label{display:block;font-size:11.5px;font-weight:bold;color:#4b6b5f;margin-bottom:2px}
+.fi:focus-within label{color:#00875f}
+.fi input,.cs-btn{width:100%;padding:6px 9px;border:1.5px solid #cfe5db;border-radius:7px;font-size:13px;background:#f6fbf9;color:#0b2a1f}
+.fi input:focus,.cs-btn:focus{outline:none;border-color:#00b17f;box-shadow:0 0 0 3px rgba(0,177,127,.15)}
+.cs{position:relative}
+.cs.open{z-index:60}
+.cs-btn{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:6px;text-align:right}
+.cs-lbl{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-caret{font-size:9px;color:#4b6b5f}
+.cs-list{display:none;position:absolute;top:100%;right:0;left:0;margin-top:3px;background:#fff;border:1.5px solid #bfe3d4;border-radius:8px;box-shadow:0 8px 24px rgba(4,80,58,.22);max-height:210px;overflow-y:auto}
+.cs.open .cs-list{display:block}
+.cs-item{padding:6px 11px;font-size:13px;cursor:pointer}
+.cs-item:hover{background:#e8f6f0}
+.cs-item.sel{background:#d3efe3;color:#04503a;font-weight:bold}
+.btns{display:flex;gap:10px;margin-bottom:10px}
+.b1,.b2{flex:1;padding:10px 12px;font-size:14px;border-radius:10px;cursor:pointer}
+.b1{border:none;font-weight:bold;color:#fff;background:linear-gradient(135deg,#04503a,#00a374);box-shadow:0 3px 10px rgba(0,120,90,.3)}
+.b1:hover{filter:brightness(1.1)}
+.b1:disabled{background:#9db5ab;box-shadow:none;cursor:wait}
+.b2{border:1.5px solid #9fcfbd;background:#fff;color:#04503a}
+.b2:hover{background:#eef8f4}
+.ld{display:flex;align-items:center;gap:12px;padding:12px;background:#fff;border-radius:10px;margin-bottom:10px}
+.sp{width:22px;height:22px;border:3px solid #cfe5db;border-top-color:#00a374;border-radius:50%;animation:spin 1s linear infinite;flex-shrink:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+.lm{font-weight:bold;color:#04503a}
+.lt{font-size:11.5px;color:#6b8a7d}
+.err{padding:10px;border-radius:10px;background:#fef2f2;color:#991b1b;font-weight:bold;margin-bottom:10px}
+.sbox{padding:10px;border-radius:10px;font-weight:bold;text-align:center;margin-bottom:10px}
+.s0{background:#dcfce7;color:#065f46}
+.s1{background:#fef3c7;color:#92400e}
+.s2{background:#fee2e2;color:#991b1b}
+.rc{display:flex;align-items:center;gap:14px;background:#fff;border-radius:12px;border-right:5px solid #cbd5e1;padding:10px 14px;margin-bottom:10px;box-shadow:0 1px 6px rgba(4,80,58,.1);animation:fu .5s ease-out backwards}
+@keyframes fu{from{opacity:0;transform:translateY(12px)}}
+.g{width:74px;height:74px;flex-shrink:0;border-radius:50%;display:grid;place-items:center;position:relative;background:conic-gradient(var(--c) calc(var(--p)*1%),#e3ece8 0)}
+.g::before{content:'';position:absolute;inset:8px;border-radius:50%;background:#fff}
+.g b{position:relative;font-size:21px;color:var(--c)}
+.rc-tx{flex:1;min-width:0}
+.rc-name{font-weight:bold;font-size:14px}
+.sub{font-size:11.5px;color:#5d7a6e}
+.badge{display:inline-block;padding:1px 12px;border-radius:12px;color:#fff;font-size:12px;font-weight:bold;margin:3px 0}
+.rc-pred{font-size:12.5px}
+.rc-prob{font-size:11.5px;color:#6b8a7d}
+.mb{margin-top:5px;padding:3px 12px;border:1px solid #9fcfbd;border-radius:8px;background:#f2faf6;color:#04503a;font-size:12px;cursor:pointer}
+.mb:hover{background:#dff3ea}
+.foot{font-size:11px;color:#6b8a7d;line-height:1.7}
+.ov{display:none;position:fixed;inset:0;background:rgba(4,40,30,.5);z-index:80;align-items:center;justify-content:center;padding:14px}
+.ov.open{display:flex}
+.md{position:relative;background:#fff;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.3);width:100%;max-width:460px;max-height:90%;overflow-y:auto;padding:20px 22px;animation:fu .25s ease-out}
+.md-x{position:absolute;top:10px;left:12px;width:28px;height:28px;border:none;border-radius:50%;background:#eef4f1;color:#4b6b5f;font-size:14px;cursor:pointer}
+.md-k{font-size:11.5px;color:#00875f}
+.md-t{font-size:18px;font-weight:bold;color:#04503a}
+.md-s{font-size:12.5px;color:#5d7a6e;margin-bottom:8px}
+.md-h{font-size:13.5px;font-weight:bold;color:#00875f;margin:10px 0 2px}
+.md p{font-size:13.5px;line-height:1.9}
+@media(max-width:820px){html,body{overflow:auto}.app{height:auto}.main{grid-template-columns:1fr}.secs{grid-template-columns:1fr}.pan-b{overflow:visible}}
+</style>
+</head>
+<body>
+<div class='app'>
+<div class='card hdr'>
+<div><h1>تقدير خطورة ترك الموظف للعمل</h1><p>أدخل بيانات الموظف لتحصل على درجة الخطورة من ثلاثة نماذج</p></div>
+<span class='srv' id='srv'><i></i><span id='srvt'>الخادم يستيقظ...</span></span>
+</div>
+<div class='main'>
+<div class='pan'><div class='pan-h'>بيانات الموظف</div><div class='pan-b'>
+<div class='note'>إذا تركتَ حقلًا فارغًا يعبّئه الخادم بقيمة متوسطة وتقلّ الدقة. النتيجة ترتيب نسبي وليست حكمًا نهائيًا، والبيانات تجريبية.</div>
+<div class='secs' id='secs'></div>
+</div></div>
+<div class='pan'><div class='pan-h'>النتائج</div><div class='pan-b'>
+<div class='btns'><button class='b1' id='btn' onclick='run()'>احسب الخطورة</button><button class='b2' onclick='resetAll()'>إعادة القيم الافتراضية</button></div>
+<div id='st'></div><div id='summary'></div><div id='out'></div><div id='foot' class='foot'></div>
+</div></div>
+</div>
+</div>
+<div class='ov' id='ov'><div class='md' id='md'></div></div>
+<script>
+var API='https://attrition-api-as1g.onrender.com';
+var RD='Research \u0026 Development';
+var sections=[
+{t:'البيانات الشخصية',keys:['Age','Gender','MaritalStatus','Education','EducationField','DistanceFromHome']},
+{t:'الوظيفة',keys:['Department','JobRole','JobLevel','BusinessTravel','OverTime','PerformanceRating']},
+{t:'الراتب والمكافآت',keys:['MonthlyIncome','DailyRate','HourlyRate','MonthlyRate','PercentSalaryHike','StockOptionLevel']},
+{t:'الرضا وبيئة العمل',keys:['EnvironmentSatisfaction','JobSatisfaction','JobInvolvement','RelationshipSatisfaction','WorkLifeBalance']},
+{t:'الخبرة والتطور',keys:['TotalWorkingYears','NumCompaniesWorked','YearsAtCompany','YearsInCurrentRole','YearsSinceLastPromotion','YearsWithCurrManager','TrainingTimesLastYear']}
+];
+var labels={
+Age:'العمر',Gender:'النوع',MaritalStatus:'الحالة الاجتماعية',Education:'المستوى التعليمي',
+EducationField:'مجال الدراسة',DistanceFromHome:'المسافة من المنزل',Department:'القسم',
+JobRole:'المسمى الوظيفي',JobLevel:'المستوى الوظيفي',BusinessTravel:'السفر للعمل',OverTime:'ساعات إضافية',
+PerformanceRating:'تقييم الأداء',MonthlyIncome:'الراتب الشهري',DailyRate:'المعدل اليومي',
+HourlyRate:'أجر الساعة',MonthlyRate:'المعدل الشهري',PercentSalaryHike:'نسبة زيادة الراتب',
+StockOptionLevel:'خيارات الأسهم',EnvironmentSatisfaction:'الرضا عن بيئة العمل',
+JobSatisfaction:'الرضا الوظيفي',JobInvolvement:'الانخراط الوظيفي',
+RelationshipSatisfaction:'الرضا عن العلاقات',WorkLifeBalance:'التوازن بين العمل والحياة',
+TotalWorkingYears:'سنوات الخبرة الكلية',NumCompaniesWorked:'عدد الشركات السابقة',
+YearsAtCompany:'سنوات في الشركة',YearsInCurrentRole:'سنوات في الدور الحالي',
+YearsSinceLastPromotion:'سنوات منذ آخر ترقية',YearsWithCurrManager:'سنوات مع المدير الحالي',
+TrainingTimesLastYear:'مرات التدريب العام الماضي'
+};
+var dep={Sales:'المبيعات','Human Resources':'الموارد البشرية'};
+dep[RD]='البحث والتطوير';
+var optLabels={
+Gender:{Female:'أنثى',Male:'ذكر'},
+MaritalStatus:{Single:'أعزب',Married:'متزوج',Divorced:'مطلّق'},
+BusinessTravel:{Travel_Rarely:'نادرًا',Travel_Frequently:'كثيرًا','Non-Travel':'لا يسافر'},
+OverTime:{Yes:'نعم',No:'لا'},
+Department:dep,
+EducationField:{'Life Sciences':'علوم حياتية',Medical:'طبي',Marketing:'تسويق','Technical Degree':'تقني','Human Resources':'موارد بشرية',Other:'أخرى'},
+JobRole:{'Sales Executive':'مدير مبيعات','Research Scientist':'باحث علمي','Laboratory Technician':'فني مختبر','Manufacturing Director':'مدير تصنيع','Healthcare Representative':'ممثل رعاية صحية',Manager:'مدير','Sales Representative':'ممثل مبيعات','Research Director':'مدير أبحاث','Human Resources':'موارد بشرية'}
+};
+var selOpts={
+Gender:['Female','Male'],
+MaritalStatus:['Single','Married','Divorced'],
+BusinessTravel:['Travel_Rarely','Travel_Frequently','Non-Travel'],
+OverTime:['Yes','No'],
+Department:['Sales',RD,'Human Resources'],
+EducationField:['Life Sciences','Medical','Marketing','Technical Degree','Human Resources','Other'],
+JobRole:['Sales Executive','Research Scientist','Laboratory Technician','Manufacturing Director','Healthcare Representative','Manager','Sales Representative','Research Director','Human Resources'],
+Education:['1','2','3','4','5'],
+JobLevel:['1','2','3','4','5'],
+PerformanceRating:['3','4'],
+StockOptionLevel:['0','1','2','3'],
+EnvironmentSatisfaction:['1','2','3','4'],
+JobSatisfaction:['1','2','3','4'],
+JobInvolvement:['1','2','3','4'],
+RelationshipSatisfaction:['1','2','3','4'],
+WorkLifeBalance:['1','2','3','4']
+};
+var numLabels={
+Education:{'1':'أقل من ثانوية','2':'ثانوية','3':'بكالوريوس','4':'ماجستير','5':'دكتوراه'},
+JobLevel:{'1':'مبتدئ','2':'متوسط','3':'أول','4':'أعلى','5':'قيادي'},
+PerformanceRating:{'3':'جيد','4':'ممتاز'},
+StockOptionLevel:{'0':'لا يوجد','1':'مستوى 1','2':'مستوى 2','3':'مستوى 3'},
+EnvironmentSatisfaction:{'1':'منخفض','2':'متوسط','3':'مرتفع','4':'مرتفع جدًا'},
+JobSatisfaction:{'1':'منخفض','2':'متوسط','3':'مرتفع','4':'مرتفع جدًا'},
+JobInvolvement:{'1':'منخفض','2':'متوسط','3':'مرتفع','4':'مرتفع جدًا'},
+RelationshipSatisfaction:{'1':'منخفض','2':'متوسط','3':'مرتفع','4':'مرتفع جدًا'},
+WorkLifeBalance:{'1':'سيئ','2':'مقبول','3':'جيد','4':'ممتاز'}
+};
+var defaults={
+Age:41,BusinessTravel:'Travel_Rarely',DailyRate:1102,Department:'Sales',
+DistanceFromHome:1,Education:'2',EducationField:'Life Sciences',
+EnvironmentSatisfaction:'2',Gender:'Female',HourlyRate:94,
+JobInvolvement:'3',JobLevel:'2',JobRole:'Sales Executive',
+JobSatisfaction:'4',MaritalStatus:'Single',MonthlyIncome:5993,
+MonthlyRate:19479,NumCompaniesWorked:8,OverTime:'Yes',
+PercentSalaryHike:11,PerformanceRating:'3',RelationshipSatisfaction:'1',
+StockOptionLevel:'0',TotalWorkingYears:8,TrainingTimesLastYear:0,
+WorkLifeBalance:'1',YearsAtCompany:6,YearsInCurrentRole:4,
+YearsSinceLastPromotion:0,YearsWithCurrManager:5
+};
+var F=[];
+sections.forEach(function(s){F=F.concat(s.keys);});
+function E(t,c,x){var e=document.createElement(t);if(c){e.className=c;}if(x!=null){e.textContent=x;}return e;}
+function $(i){return document.getElementById(i);}
+function selText(k,v){
+if(v===''||v==null){return '-- اختر --';}
+return (optLabels[k]&&optLabels[k][v])||(numLabels[k]&&numLabels[k][v])||v;
+}
+function closeSel(){
+var ls=document.querySelectorAll('.cs');
+for(var i=0;i<ls.length;i++){ls[i].classList.remove('open');}
+}
+function setSel(k,v){
+var w=$('cs_'+k);
+w.querySelector('input').value=v;
+w.querySelector('.cs-lbl').textContent=selText(k,v);
+var it=w.querySelectorAll('.cs-item');
+for(var i=0;i<it.length;i++){it[i].classList.toggle('sel',it[i].getAttribute('data-v')===v);}
+}
+function mkSel(k){
+var w=E('div','cs');
+w.id='cs_'+k;
+var h=E('input');
+h.type='hidden';
+h.id='f_'+k;
+var b=E('button','cs-btn');
+b.type='button';
+b.appendChild(E('span','cs-lbl'));
+b.appendChild(E('span','cs-caret','▼'));
+var l=E('div','cs-list');
+[''].concat(selOpts[k]).forEach(function(v){
+var it=E('div','cs-item',selText(k,v));
+it.setAttribute('data-v',v);
+it.onclick=function(e){e.stopPropagation();setSel(k,v);closeSel();};
+l.appendChild(it);
+});
+b.onclick=function(e){
+e.stopPropagation();
+var was=w.classList.contains('open');
+closeSel();
+if(!was){w.classList.add('open');}
+};
+w.appendChild(h);
+w.appendChild(b);
+w.appendChild(l);
+return w;
+}
+function mkNum(k){
+var el=E('input');
+el.type='number';
+el.id='f_'+k;
+el.min='0';
+return el;
+}
+function buildUI(){
+var box=$('secs');
+sections.forEach(function(sec){
+var s=E('div','sec');
+var t=E('div','sec-t');
+t.appendChild(E('span','n'));
+t.appendChild(E('span',null,sec.t));
+s.appendChild(t);
+var g=E('div','fg');
+sec.keys.forEach(function(k){
+var f=E('div','fi');
+f.appendChild(E('label',null,labels[k]));
+f.appendChild(selOpts[k]?mkSel(k):mkNum(k));
+g.appendChild(f);
+});
+s.appendChild(g);
+box.appendChild(s);
+});
+}
+function setAll(){
+F.forEach(function(k){
+var d=defaults[k]!=null?String(defaults[k]):'';
+if(selOpts[k]){setSel(k,d);}else{$('f_'+k).value=d;}
+});
+}
+buildUI();
+setAll();
+function closeM(){$('ov').classList.remove('open');}
+document.addEventListener('click',closeSel);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeSel();closeM();}});
+$('ov').addEventListener('click',function(e){if(e.target===this){closeM();}});
+function setSrv(){$('srv').className='srv ok';$('srvt').textContent='الخادم جاهز';}
+function wake(n){
+fetch(API+'/').then(function(r){
+if(r.ok){setSrv();}else{retry(n);}
+}).catch(function(){retry(n);});
+}
+function retry(n){
+if(n<24){setTimeout(function(){wake(n+1);},5000);}
+else{$('srvt').textContent='الخادم لا يستجيب';}
+}
+wake(0);
+function resetAll(){
+setAll();
+['st','out','summary','foot'].forEach(function(i){$(i).textContent='';});
+$('summary').className='';
+}
+function sleep(ms){return new Promise(function(r){setTimeout(r,ms);});}
+var mNames={LogReg:'Logistic Regression',RandomForest:'Random Forest',XGBoost:'XGBoost'};
+var mSub={LogReg:'نموذج خطي أساسي',RandomForest:'مجموعة أشجار قرار',XGBoost:'تعزيز متدرّج للأشجار'};
+var lvlAr={High:'مرتفعة',Medium:'متوسطة',Low:'منخفضة'};
+var lvlClr={High:'#dc2626',Medium:'#d97706',Low:'#059669'};
+var modelInfo={
+LogReg:{
+what:'يشبه مديرًا يقيّم الموظف بجدول نقاط ثابت: لكل عامل نقاط ترفع احتمال ترك العمل أو تخفضه، وإذا بلغ المجموع حدًّا معينًا يتوقع أن يترك الموظف عمله. هو أسهل النماذج فهمًا، ونستخدمه مرجعًا نقارن به النموذجين الآخرين.',
+how:'يجمع هذه النقاط ويحوّل المجموع إلى رقم بين 0 و1. إذا تجاوز الرقم حدّ القرار يكون التوقع «سيترك»، وإلا يكون «سيستمر».'
+},
+RandomForest:{
+what:'يشبه لجنة من عشرات المقيّمين، يفحص كل منهم جانبًا مختلفًا من ملف الموظف. يلتقط العلاقات المعقدة بين العوامل، وهو أدق من مقيّم واحد لأن القرار يُبنى على رأي المجموعة.',
+how:'يطرح كل مقيّم أسئلة بسيطة بالتتابع، مثل: هل يعمل ساعات إضافية؟ هل رضاه منخفض؟ ثم يصل إلى رأيه. بعد ذلك تُحصى الآراء، فإذا قالت الأغلبية «سيترك» يُصنَّف الموظف كذلك.'
+},
+XGBoost:{
+what:'يشبه مقيّمًا يتعلم من أخطائه: التقييم الأول يخطئ في حالات معينة، فيركّز التقييم التالي عليها تحديدًا، وهكذا حتى تقل الأخطاء. يُعد من أقوى النماذج على البيانات الجدولية مثل بيانات الموظفين.',
+how:'يجمع نتائج كل هذه التقييمات في رقم واحد، فإذا بلغ حدّ القرار يتوقع «سيترك». شرحه أصعب من النموذجين الآخرين، لكن نتائجه غالبًا قوية.'
+}
+};
+function openM(n){
+var i=modelInfo[n]||{what:'',how:''};
+var m=$('md');
+m.textContent='';
+var x=E('button','md-x','✕');
+x.onclick=closeM;
+m.appendChild(x);
+m.appendChild(E('div','md-k','كيف يعمل هذا النموذج؟'));
+m.appendChild(E('div','md-t',mNames[n]||n));
+m.appendChild(E('div','md-s',mSub[n]||''));
+m.appendChild(E('div','md-h','ماذا يفعل؟'));
+m.appendChild(E('p',null,i.what));
+m.appendChild(E('div','md-h','كيف يتخذ القرار؟'));
+m.appendChild(E('p',null,i.how));
+m.scrollTop=0;
+$('ov').classList.add('open');
+}
+function showRes(res){
+var keys=Object.keys(res);
+var yc=0;
+keys.forEach(function(n){if(res[n].predicted_attrition==='Yes'){yc++;}});
+var sm=$('summary');
+sm.textContent=yc+' من 3 نماذج توقّعت ترك الموظف للعمل';
+sm.className='sbox '+(yc>=2?'s2':(yc===1?'s1':'s0'));
+var out=$('out');
+out.textContent='';
+keys.forEach(function(n,i){
+var m=res[n];
+var clr=lvlClr[m.risk_level]||'#64748b';
+var sc=Math.round(m.probability*100);
+var c=E('div','rc');
+c.style.borderRightColor=clr;
+c.style.animationDelay=(i*0.15)+'s';
+var g=E('div','g');
+g.style.setProperty('--p',sc);
+g.style.setProperty('--c',clr);
+g.appendChild(E('b',null,String(sc)));
+var tx=E('div','rc-tx');
+tx.appendChild(E('div','rc-name',mNames[n]||n));
+tx.appendChild(E('div','sub',mSub[n]||''));
+var bd=E('span','badge','خطورة '+(lvlAr[m.risk_level]||''));
+bd.style.background=clr;
+tx.appendChild(bd);
+tx.appendChild(E('div','rc-pred','التوقع: '+(m.predicted_attrition==='Yes'?'سيترك العمل':'سيستمر في العمل')));
+tx.appendChild(E('div','rc-prob','درجة الخطورة: '+sc+' من 100'));
+var b=E('button','mb','عن النموذج');
+b.onclick=function(){openM(n);};
+tx.appendChild(b);
+c.appendChild(g);
+c.appendChild(tx);
+out.appendChild(c);
+});
+$('foot').textContent='يقارن المستوى الموظف ببقية الموظفين داخل النموذج نفسه. يعتمد التوقع على حدّ القرار الخاص بكل نموذج، لذا قد يختلف عن المستوى. لا تقارن درجات النماذج ببعضها، فالدرجة ليست احتمالًا حقيقيًا.';
+}
+async function run(){
+var data={};
+F.forEach(function(k){
+var v=$('f_'+k).value;
+if(v===''){data[k]='';}
+else if(!selOpts[k]||numLabels[k]){data[k]=Number(v);}
+else{data[k]=v;}
+});
+var btn=$('btn');
+btn.disabled=true;
+$('out').textContent='';
+$('foot').textContent='';
+$('summary').textContent='';
+$('summary').className='';
+var st=$('st');
+st.textContent='';
+var ld=E('div','ld');
+var tb=E('div');
+var lm=E('div','lm');
+var lt=E('div','lt');
+ld.appendChild(E('i','sp'));
+tb.appendChild(lm);
+tb.appendChild(lt);
+ld.appendChild(tb);
+st.appendChild(ld);
+var t0=Date.now();
+function tick(){
+var s=Math.round((Date.now()-t0)/1000);
+var m='جارٍ تحليل بيانات الموظف...';
+if(s>=3){m='جارٍ تشغيل الخادم (الاستضافة مجانية وتنام عند عدم الاستخدام)...';}
+if(s>=25){m='جارٍ تحميل النماذج الثلاثة...';}
+if(s>=50){m='قاربنا على الانتهاء، شكرًا لصبرك...';}
+lm.textContent=m;
+lt.textContent='مضت '+s+' ثانية';
+}
+tick();
+var iv=setInterval(tick,1000);
+for(var i=0;i<12;i++){
+try{
+var ctl=new AbortController();
+var t=setTimeout(function(){ctl.abort();},15000);
+var r=await fetch(API+'/predict',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),signal:ctl.signal});
+clearTimeout(t);
+if(r.ok){clearInterval(iv);setSrv();st.textContent='';showRes(await r.json());btn.disabled=false;return;}
+if(r.status>=400&&r.status<500){clearInterval(iv);st.textContent='';st.appendChild(E('div','err','توجد قيمة غير صحيحة في الحقول.'));btn.disabled=false;return;}
+}catch(e){}
+await sleep(5000);
+}
+clearInterval(iv);
+st.textContent='';
+st.appendChild(E('div','err','لم يستجب الخادم. انتظر قليلًا ثم حاول مرة أخرى.'));
+btn.disabled=false;
+}
+</script>
+</body>
+</html>
+""></iframe>"
