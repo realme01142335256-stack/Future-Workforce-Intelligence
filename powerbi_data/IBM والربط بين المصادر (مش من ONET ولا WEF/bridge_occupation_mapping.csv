@@ -1,0 +1,19 @@
+IBM JobRole,O*NET-SOC Code,Match Type,Confidence,Notes
+Sales Representative,41-4012.00,Official Title,High,"Wholesale/manufacturing sales, non-technical products"
+Sales Representative,41-4011.00,Official Title,High,"Wholesale/manufacturing sales, technical and scientific products"
+Sales Representative,41-3091.00,Official Title,Medium,Sales reps of services
+Sales Executive,41-4011.00,Alternate Title,Medium,"No official match, alternate titles only; overlaps Sales Representative"
+Sales Executive,11-2022.00,Alternate Title,Low,Sales Managers; only 14 of 326 are JobLevel 4
+Healthcare Representative,41-4011.00,Alternate Title,Low,"Pharma/chemical sales titles, but IBM places this role in R&D; review"
+Laboratory Technician,19-4021.00,Alternate Title,Medium,Biological Technicians
+Laboratory Technician,19-4031.00,Alternate Title,Medium,Chemical Technicians
+Laboratory Technician,29-2012.00,Official Title,Medium,Medical and Clinical Lab Technicians; clinical rather than R&D setting
+Manufacturing Director,11-3051.00,Official Title,Medium,Industrial Production Managers; 90 of 145 are JobLevel 2
+Manager,11-1021.00,Official Title,Medium,"General and Operations Managers; generic role across HR 11, R&D 54, Sales 37"
+Research Director,11-9121.00,Alternate Title,Medium,Natural Sciences Managers
+Research Director,11-9041.00,Alternate Title,Low,Architectural and Engineering Managers
+Human Resources,13-1071.00,Official Title,High,Human Resources Specialists
+Human Resources,43-4161.00,Official Title,Low,HR Assistants; 33 of 52 are JobLevel 1
+Research Scientist,19-1042.00,Alternate Title,Medium,Medical Scientists; assumes life-sciences R&D
+Research Scientist,19-1029.04,Alternate Title,Medium,Biologists; assumes life-sciences R&D
+Research Scientist,19-2031.00,Alternate Title,Medium,Chemists; assumes life-sciences R&D

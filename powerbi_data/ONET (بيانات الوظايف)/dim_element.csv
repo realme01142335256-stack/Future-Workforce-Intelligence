@@ -1,0 +1,162 @@
+﻿Element ID,Element Name,Element Type,Skill Category,Description
+2.A.1.a,Reading Comprehension,Skill,Essential Skills,Understanding written sentences and paragraphs in work-related documents.
+2.A.1.b,Active Listening,Skill,Essential Skills,"Giving full attention to what other people are saying, taking time to understand the points being made, asking questions as appropriate, and not interrupting at inappropriate times."
+2.A.1.c,Writing,Skill,Essential Skills,Communicating effectively in writing as appropriate for the needs of the audience.
+2.A.1.d,Speaking,Skill,Essential Skills,Talking to others to convey information effectively.
+2.A.1.e,Mathematics,Skill,Essential Skills,Using mathematics to solve problems.
+2.A.1.f,Science,Skill,Essential Skills,Using scientific rules and methods to solve problems.
+2.A.2.a,Critical Thinking,Skill,Essential Skills,"Using logic and reasoning to identify the strengths and weaknesses of alternative solutions, conclusions, or approaches to problems."
+2.A.2.b,Active Learning,Skill,Essential Skills,Understanding the implications of new information for both current and future problem-solving and decision-making.
+2.A.2.c,Learning Strategies,Skill,Essential Skills,Selecting and using training/instructional methods and procedures appropriate for the situation when learning or teaching new things.
+2.A.2.d,Monitoring,Skill,Essential Skills,"Monitoring/Assessing performance of yourself, other individuals, or organizations to make improvements or take corrective action."
+2.B.1.a,Social Perceptiveness,Skill,Transferable Skills,Being aware of others' reactions and understanding why they react as they do.
+2.B.1.b,Coordination,Skill,Transferable Skills,Adjusting actions in relation to others' actions.
+2.B.1.c,Persuasion,Skill,Transferable Skills,Persuading others to change their minds or behavior.
+2.B.1.d,Negotiation,Skill,Transferable Skills,Bringing others together and trying to reconcile differences.
+2.B.1.e,Instructing,Skill,Transferable Skills,Teaching others how to do something.
+2.B.1.f,Service Orientation,Skill,Transferable Skills,Actively looking for ways to help people.
+2.B.2.i,Complex Problem Solving,Skill,Transferable Skills,Identifying complex problems and reviewing related information to develop and evaluate options and implement solutions.
+2.B.3.a,Operations Analysis,Skill,Transferable Skills,Analyzing needs and product requirements to create a design.
+2.B.3.b,Technology Design,Skill,Transferable Skills,Generating or adapting equipment and technology to serve user needs.
+2.B.3.c,Equipment Selection,Skill,Transferable Skills,Determining the kind of tools and equipment needed to do a job.
+2.B.3.d,Installation,Skill,Transferable Skills,"Installing equipment, machines, wiring, or programs to meet specifications."
+2.B.3.e,Programming,Skill,Transferable Skills,Writing computer programs for various purposes.
+2.B.3.g,Operations Monitoring,Skill,Transferable Skills,"Watching gauges, dials, or other indicators to make sure a machine is working properly."
+2.B.3.h,Operation and Control,Skill,Transferable Skills,Controlling operations of equipment or systems.
+2.B.3.j,Equipment Maintenance,Skill,Transferable Skills,Performing routine maintenance on equipment and determining when and what kind of maintenance is needed.
+2.B.3.k,Troubleshooting,Skill,Transferable Skills,Determining causes of operating errors and deciding what to do about it.
+2.B.3.l,Repairing,Skill,Transferable Skills,Repairing machines or systems using the needed tools.
+2.B.3.m,Quality Control Analysis,Skill,Transferable Skills,"Conducting tests and inspections of products, services, or processes to evaluate quality or performance."
+2.B.4.e,Judgment and Decision Making,Skill,Transferable Skills,Considering the relative costs and benefits of potential actions to choose the most appropriate one.
+2.B.4.g,Systems Analysis,Skill,Transferable Skills,"Determining how a system should work and how changes in conditions, operations, and the environment will affect outcomes."
+2.B.4.h,Systems Evaluation,Skill,Transferable Skills,"Identifying measures or indicators of system performance and the actions needed to improve or correct performance, relative to the goals of the system."
+2.B.5.a,Time Management,Skill,Transferable Skills,Managing one's own time and the time of others.
+2.B.5.b,Management of Financial Resources,Skill,Transferable Skills,"Determining how money will be spent to get the work done, and accounting for these expenditures."
+2.B.5.c,Management of Material Resources,Skill,Transferable Skills,"Obtaining and seeing to the appropriate use of equipment, facilities, and materials needed to do certain work."
+2.B.5.d,Management of Personnel Resources,Skill,Transferable Skills,"Motivating, developing, and directing people as they work, identifying the best people for the job."
+2.C.1.a,Administration and Management,Knowledge,Knowledge,"Knowledge of business and management principles involved in strategic planning, resource allocation, human resources modeling, leadership technique, production methods, and coordination of people and resources."
+2.C.1.b,Administrative,Knowledge,Knowledge,"Knowledge of administrative and office procedures and systems such as word processing, managing files and records, stenography and transcription, designing forms, and workplace terminology."
+2.C.1.c,Economics and Accounting,Knowledge,Knowledge,"Knowledge of economic and accounting principles and practices, the financial markets, banking, and the analysis and reporting of financial data."
+2.C.1.d,Sales and Marketing,Knowledge,Knowledge,"Knowledge of principles and methods for showing, promoting, and selling products or services. This includes marketing strategy and tactics, product demonstration, sales techniques, and sales control systems."
+2.C.1.e,Customer and Personal Service,Knowledge,Knowledge,"Knowledge of principles and processes for providing customer and personal services. This includes customer needs assessment, meeting quality standards for services, and evaluation of customer satisfaction."
+2.C.1.f,Personnel and Human Resources,Knowledge,Knowledge,"Knowledge of principles and procedures for personnel recruitment, selection, training, compensation and benefits, labor relations and negotiation, and personnel information systems."
+2.C.2.a,Production and Processing,Knowledge,Knowledge,"Knowledge of raw materials, production processes, quality control, costs, and other techniques for maximizing the effective manufacture and distribution of goods."
+2.C.2.b,Food Production,Knowledge,Knowledge,"Knowledge of techniques and equipment for planting, growing, and harvesting food products (both plant and animal) for consumption, including storage/handling techniques."
+2.C.3.a,Computers and Electronics,Knowledge,Knowledge,"Knowledge of circuit boards, processors, chips, electronic equipment, and computer hardware and software, including applications and programming."
+2.C.3.b,Engineering and Technology,Knowledge,Knowledge,"Knowledge of the practical application of engineering science and technology. This includes applying principles, techniques, procedures, and equipment to the design and production of various goods and services."
+2.C.3.c,Design,Knowledge,Knowledge,"Knowledge of design techniques, tools, and principles involved in production of precision technical plans, blueprints, drawings, and models."
+2.C.3.d,Building and Construction,Knowledge,Knowledge,"Knowledge of materials, methods, and the tools involved in the construction or repair of houses, buildings, or other structures such as highways and roads."
+2.C.3.e,Mechanical,Knowledge,Knowledge,"Knowledge of machines and tools, including their designs, uses, repair, and maintenance."
+2.C.4.a,Mathematics,Knowledge,Knowledge,"Knowledge of arithmetic, algebra, geometry, calculus, statistics, and their applications."
+2.C.4.b,Physics,Knowledge,Knowledge,"Knowledge and prediction of physical principles, laws, their interrelationships, and applications to understanding fluid, material, and atmospheric dynamics, and mechanical, electrical, atomic and sub-atomic structures and processes."
+2.C.4.c,Chemistry,Knowledge,Knowledge,"Knowledge of the chemical composition, structure, and properties of substances and of the chemical processes and transformations that they undergo. This includes uses of chemicals and their interactions, danger signs, production techniques, and disposal methods."
+2.C.4.d,Biology,Knowledge,Knowledge,"Knowledge of plant and animal organisms, their tissues, cells, functions, interdependencies, and interactions with each other and the environment."
+2.C.4.e,Psychology,Knowledge,Knowledge,"Knowledge of human behavior and performance; individual differences in ability, personality, and interests; learning and motivation; psychological research methods; and the assessment and treatment of behavioral and affective disorders."
+2.C.4.f,Sociology and Anthropology,Knowledge,Knowledge,"Knowledge of group behavior and dynamics, societal trends and influences, human migrations, ethnicity, cultures, and their history and origins."
+2.C.4.g,Geography,Knowledge,Knowledge,"Knowledge of principles and methods for describing the features of land, sea, and air masses, including their physical characteristics, locations, interrelationships, and distribution of plant, animal, and human life."
+2.C.5.a,Medicine and Dentistry,Knowledge,Knowledge,"Knowledge of the information and techniques needed to diagnose and treat human injuries, diseases, and deformities. This includes symptoms, treatment alternatives, drug properties and interactions, and preventive health-care measures."
+2.C.5.b,Therapy and Counseling,Knowledge,Knowledge,"Knowledge of principles, methods, and procedures for diagnosis, treatment, and rehabilitation of physical and mental dysfunctions, and for career counseling and guidance."
+2.C.6,Education and Training,Knowledge,Knowledge,"Knowledge of principles and methods for curriculum and training design, teaching and instruction for individuals and groups, and the measurement of training effects."
+2.C.7.a,English Language,Knowledge,Knowledge,"Knowledge of the structure and content of the English language including the meaning and spelling of words, and rules of composition and grammar."
+2.C.7.b,Foreign Language,Knowledge,Knowledge,"Knowledge of the structure and content of a foreign (non-English) language including the meaning and spelling of words, rules of composition and grammar, and pronunciation."
+2.C.7.c,Fine Arts,Knowledge,Knowledge,"Knowledge of the theory and techniques required to compose, produce, and perform works of music, dance, visual arts, drama, and sculpture."
+2.C.7.d,History and Archeology,Knowledge,Knowledge,"Knowledge of historical events and their causes, indicators, and effects on civilizations and cultures."
+2.C.7.e,Philosophy and Theology,Knowledge,Knowledge,"Knowledge of different philosophical systems and religions. This includes their basic principles, values, ethics, ways of thinking, customs, practices, and their impact on human culture."
+2.C.8.a,Public Safety and Security,Knowledge,Knowledge,"Knowledge of relevant equipment, policies, procedures, and strategies to promote effective local, state, or national security operations for the protection of people, data, property, and institutions."
+2.C.8.b,Law and Government,Knowledge,Knowledge,"Knowledge of laws, legal codes, court procedures, precedents, government regulations, executive orders, agency rules, and the democratic political process."
+2.C.9.a,Telecommunications,Knowledge,Knowledge,"Knowledge of transmission, broadcasting, switching, control, and operation of telecommunications systems."
+2.C.9.b,Communications and Media,Knowledge,Knowledge,"Knowledge of media production, communication, and dissemination techniques and methods. This includes alternative ways to inform and entertain via written, oral, and visual media."
+2.C.10,Transportation,Knowledge,Knowledge,"Knowledge of principles and methods for moving people or goods by air, rail, sea, or road, including the relative costs and benefits."
+1.A.1.a.1,Oral Comprehension,Ability,Abilities,The ability to listen to and understand information and ideas presented through spoken words and sentences.
+1.A.1.a.2,Written Comprehension,Ability,Abilities,The ability to read and understand information and ideas presented in writing.
+1.A.1.a.3,Oral Expression,Ability,Abilities,The ability to communicate information and ideas in speaking so others will understand.
+1.A.1.a.4,Written Expression,Ability,Abilities,The ability to communicate information and ideas in writing so others will understand.
+1.A.1.b.1,Fluency of Ideas,Ability,Abilities,"The ability to come up with a number of ideas about a topic (the number of ideas is important, not their quality, correctness, or creativity)."
+1.A.1.b.2,Originality,Ability,Abilities,"The ability to come up with unusual or clever ideas about a given topic or situation, or to develop creative ways to solve a problem."
+1.A.1.b.3,Problem Sensitivity,Ability,Abilities,"The ability to tell when something is wrong or is likely to go wrong. It does not involve solving the problem, only recognizing that there is a problem."
+1.A.1.b.4,Deductive Reasoning,Ability,Abilities,The ability to apply general rules to specific problems to produce answers that make sense.
+1.A.1.b.5,Inductive Reasoning,Ability,Abilities,The ability to combine pieces of information to form general rules or conclusions (includes finding a relationship among seemingly unrelated events).
+1.A.1.b.6,Information Ordering,Ability,Abilities,"The ability to arrange things or actions in a certain order or pattern according to a specific rule or set of rules (e.g., patterns of numbers, letters, words, pictures, mathematical operations)."
+1.A.1.b.7,Category Flexibility,Ability,Abilities,The ability to generate or use different sets of rules for combining or grouping things in different ways.
+1.A.1.c.1,Mathematical Reasoning,Ability,Abilities,The ability to choose the right mathematical methods or formulas to solve a problem.
+1.A.1.c.2,Number Facility,Ability,Abilities,"The ability to add, subtract, multiply, or divide quickly and correctly."
+1.A.1.d.1,Memorization,Ability,Abilities,"The ability to remember information such as words, numbers, pictures, and procedures."
+1.A.1.e.1,Speed of Closure,Ability,Abilities,"The ability to quickly make sense of, combine, and organize information into meaningful patterns."
+1.A.1.e.2,Flexibility of Closure,Ability,Abilities,"The ability to identify or detect a known pattern (a figure, object, word, or sound) that is hidden in other distracting material."
+1.A.1.e.3,Perceptual Speed,Ability,Abilities,"The ability to quickly and accurately compare similarities and differences among sets of letters, numbers, objects, pictures, or patterns. The things to be compared may be presented at the same time or one after the other. This ability also includes comparing a presented object with a remembered object."
+1.A.1.f.1,Spatial Orientation,Ability,Abilities,The ability to know your location in relation to the environment or to know where other objects are in relation to you.
+1.A.1.f.2,Visualization,Ability,Abilities,The ability to imagine how something will look after it is moved around or when its parts are moved or rearranged.
+1.A.1.g.1,Selective Attention,Ability,Abilities,The ability to concentrate on a task over a period of time without being distracted.
+1.A.1.g.2,Time Sharing,Ability,Abilities,"The ability to shift back and forth between two or more activities or sources of information (such as speech, sounds, touch, or other sources)."
+1.A.2.a.1,Arm-Hand Steadiness,Ability,Abilities,The ability to keep your hand and arm steady while moving your arm or while holding your arm and hand in one position.
+1.A.2.a.2,Manual Dexterity,Ability,Abilities,"The ability to quickly move your hand, your hand together with your arm, or your two hands to grasp, manipulate, or assemble objects."
+1.A.2.a.3,Finger Dexterity,Ability,Abilities,"The ability to make precisely coordinated movements of the fingers of one or both hands to grasp, manipulate, or assemble very small objects."
+1.A.2.b.1,Control Precision,Ability,Abilities,The ability to quickly and repeatedly adjust the controls of a machine or a vehicle to exact positions.
+1.A.2.b.2,Multilimb Coordination,Ability,Abilities,"The ability to coordinate two or more limbs (for example, two arms, two legs, or one leg and one arm) while sitting, standing, or lying down. It does not involve performing the activities while the whole body is in motion."
+1.A.2.b.3,Response Orientation,Ability,Abilities,"The ability to choose quickly between two or more movements in response to two or more different signals (lights, sounds, pictures). It includes the speed with which the correct response is started with the hand, foot, or other body part."
+1.A.2.b.4,Rate Control,Ability,Abilities,The ability to time your movements or the movement of a piece of equipment in anticipation of changes in the speed and/or direction of a moving object or scene.
+1.A.2.c.1,Reaction Time,Ability,Abilities,"The ability to quickly respond (with the hand, finger, or foot) to a signal (sound, light, picture) when it appears."
+1.A.2.c.2,Wrist-Finger Speed,Ability,Abilities,"The ability to make fast, simple, repeated movements of the fingers, hands, and wrists."
+1.A.2.c.3,Speed of Limb Movement,Ability,Abilities,The ability to quickly move the arms and legs.
+1.A.3.a.1,Static Strength,Ability,Abilities,"The ability to exert maximum muscle force to lift, push, pull, or carry objects."
+1.A.3.a.2,Explosive Strength,Ability,Abilities,"The ability to use short bursts of muscle force to propel oneself (as in jumping or sprinting), or to throw an object."
+1.A.3.a.3,Dynamic Strength,Ability,Abilities,The ability to exert muscle force repeatedly or continuously over time. This involves muscular endurance and resistance to muscle fatigue.
+1.A.3.a.4,Trunk Strength,Ability,Abilities,"The ability to use your abdominal and lower back muscles to support part of the body repeatedly or continuously over time without ""giving out"" or fatiguing."
+1.A.3.b.1,Stamina,Ability,Abilities,The ability to exert yourself physically over long periods of time without getting winded or out of breath.
+1.A.3.c.1,Extent Flexibility,Ability,Abilities,"The ability to bend, stretch, twist, or reach with your body, arms, and/or legs."
+1.A.3.c.2,Dynamic Flexibility,Ability,Abilities,"The ability to quickly and repeatedly bend, stretch, twist, or reach out with your body, arms, and/or legs."
+1.A.3.c.3,Gross Body Coordination,Ability,Abilities,"The ability to coordinate the movement of your arms, legs, and torso together when the whole body is in motion."
+1.A.3.c.4,Gross Body Equilibrium,Ability,Abilities,The ability to keep or regain your body balance or stay upright when in an unstable position.
+1.A.4.a.1,Near Vision,Ability,Abilities,The ability to see details at close range (within a few feet of the observer).
+1.A.4.a.2,Far Vision,Ability,Abilities,The ability to see details at a distance.
+1.A.4.a.3,Visual Color Discrimination,Ability,Abilities,"The ability to match or detect differences between colors, including shades of color and brightness."
+1.A.4.a.4,Night Vision,Ability,Abilities,The ability to see under low-light conditions.
+1.A.4.a.5,Peripheral Vision,Ability,Abilities,The ability to see objects or movement of objects to one's side when the eyes are looking ahead.
+1.A.4.a.6,Depth Perception,Ability,Abilities,"The ability to judge which of several objects is closer or farther away from you, or to judge the distance between you and an object."
+1.A.4.a.7,Glare Sensitivity,Ability,Abilities,The ability to see objects in the presence of a glare or bright lighting.
+1.A.4.b.1,Hearing Sensitivity,Ability,Abilities,The ability to detect or tell the differences between sounds that vary in pitch and loudness.
+1.A.4.b.2,Auditory Attention,Ability,Abilities,The ability to focus on a single source of sound in the presence of other distracting sounds.
+1.A.4.b.3,Sound Localization,Ability,Abilities,The ability to tell the direction from which a sound originated.
+1.A.4.b.4,Speech Recognition,Ability,Abilities,The ability to identify and understand the speech of another person.
+1.A.4.b.5,Speech Clarity,Ability,Abilities,The ability to speak clearly so others can understand you.
+4.A.1.a.1,Getting Information,Work Activity,Work Activities,"Observing, receiving, and otherwise obtaining information from all relevant sources."
+4.A.1.a.2,"Monitoring Processes, Materials, or Surroundings",Work Activity,Work Activities,"Monitoring and reviewing information from materials, events, or the environment, to detect or assess problems."
+4.A.1.b.1,"Identifying Objects, Actions, and Events",Work Activity,Work Activities,"Identifying information by categorizing, estimating, recognizing differences or similarities, and detecting changes in circumstances or events."
+4.A.1.b.2,"Inspecting Equipment, Structures, or Materials",Work Activity,Work Activities,"Inspecting equipment, structures, or materials to identify the cause of errors or other problems or defects."
+4.A.1.b.3,"Estimating the Quantifiable Characteristics of Products, Events, or Information",Work Activity,Work Activities,"Estimating sizes, distances, and quantities; or determining time, costs, resources, or materials needed to perform a work activity."
+4.A.2.a.1,"Judging the Qualities of Objects, Services, or People",Work Activity,Work Activities,"Assessing the value, importance, or quality of things or people."
+4.A.2.a.2,Processing Information,Work Activity,Work Activities,"Compiling, coding, categorizing, calculating, tabulating, auditing, or verifying information or data."
+4.A.2.a.3,Evaluating Information to Determine Compliance with Standards,Work Activity,Work Activities,"Using relevant information and individual judgment to determine whether events or processes comply with laws, regulations, or standards."
+4.A.2.a.4,Analyzing Data or Information,Work Activity,Work Activities,"Identifying the underlying principles, reasons, or facts of information by breaking down information or data into separate parts."
+4.A.2.b.1,Making Decisions and Solving Problems,Work Activity,Work Activities,Analyzing information and evaluating results to choose the best solution and solve problems.
+4.A.2.b.2,Thinking Creatively,Work Activity,Work Activities,"Developing, designing, or creating new applications, ideas, relationships, systems, or products, including artistic contributions."
+4.A.2.b.3,Updating and Using Relevant Knowledge,Work Activity,Work Activities,Keeping up-to-date technically and applying new knowledge to your job.
+4.A.2.b.4,Developing Objectives and Strategies,Work Activity,Work Activities,Establishing long-range objectives and specifying the strategies and actions to achieve them.
+4.A.2.b.5,Scheduling Work and Activities,Work Activity,Work Activities,"Scheduling events, programs, and activities, as well as the work of others."
+4.A.2.b.6,"Organizing, Planning, and Prioritizing Work",Work Activity,Work Activities,"Developing specific goals and plans to prioritize, organize, and accomplish your work."
+4.A.3.a.1,Performing General Physical Activities,Work Activity,Work Activities,"Performing general physical activities includes doing activities that require considerable use of your arms and legs and moving your whole body, such as climbing, lifting, balancing, walking, stooping, and handling materials."
+4.A.3.a.2,Handling and Moving Objects,Work Activity,Work Activities,"Using hands and arms in handling, installing, positioning, and moving materials, and manipulating things."
+4.A.3.a.3,Controlling Machines and Processes,Work Activity,Work Activities,Using either control mechanisms or direct physical activity to operate machines or processes (not including computers or vehicles).
+4.A.3.a.4,"Operating Vehicles, Mechanized Devices, or Equipment",Work Activity,Work Activities,"Running, maneuvering, navigating, or driving vehicles or mechanized equipment, such as forklifts, passenger vehicles, aircraft, or watercraft."
+4.A.3.b.1,Working with Computers,Work Activity,Work Activities,"Using computers and computer systems (including hardware and software) to program, write software, set up functions, enter data, or process information."
+4.A.3.b.2,"Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",Work Activity,Work Activities,"Providing documentation, detailed instructions, drawings, or specifications to tell others about how devices, parts, equipment, or structures are to be fabricated, constructed, assembled, modified, maintained, or used."
+4.A.3.b.4,Repairing and Maintaining Mechanical Equipment,Work Activity,Work Activities,"Servicing, repairing, adjusting, and testing machines, devices, moving parts, and equipment that operate primarily on the basis of mechanical (not electronic) principles."
+4.A.3.b.5,Repairing and Maintaining Electronic Equipment,Work Activity,Work Activities,"Servicing, repairing, calibrating, regulating, fine-tuning, or testing machines, devices, and equipment that operate primarily on the basis of electrical or electronic (not mechanical) principles."
+4.A.3.b.6,Documenting/Recording Information,Work Activity,Work Activities,"Entering, transcribing, recording, storing, or maintaining information in written or electronic/magnetic form."
+4.A.4.a.1,Interpreting the Meaning of Information for Others,Work Activity,Work Activities,Translating or explaining what information means and how it can be used.
+4.A.4.a.2,"Communicating with Supervisors, Peers, or Subordinates",Work Activity,Work Activities,"Providing information to supervisors, co-workers, and subordinates by telephone, in written form, e-mail, or in person."
+4.A.4.a.3,Communicating with People Outside the Organization,Work Activity,Work Activities,"Communicating with people outside the organization, representing the organization to customers, the public, government, and other external sources. This information can be exchanged in person, in writing, or by telephone or e-mail."
+4.A.4.a.4,Establishing and Maintaining Interpersonal Relationships,Work Activity,Work Activities,"Developing constructive and cooperative working relationships with others, and maintaining them over time."
+4.A.4.a.5,Assisting and Caring for Others,Work Activity,Work Activities,"Providing personal assistance, medical attention, emotional support, or other personal care to others such as coworkers, customers, or patients."
+4.A.4.a.6,Selling or Influencing Others,Work Activity,Work Activities,Convincing others to buy merchandise/goods or to otherwise change their minds or actions.
+4.A.4.a.7,Resolving Conflicts and Negotiating with Others,Work Activity,Work Activities,"Handling complaints, settling disputes, and resolving grievances and conflicts, or otherwise negotiating with others."
+4.A.4.a.8,Performing for or Working Directly with the Public,Work Activity,Work Activities,"Performing for people or dealing directly with the public. This includes serving customers in restaurants and stores, and receiving clients or guests."
+4.A.4.b.1,Coordinating the Work and Activities of Others,Work Activity,Work Activities,Getting members of a group to work together to accomplish tasks.
+4.A.4.b.2,Developing and Building Teams,Work Activity,Work Activities,"Encouraging and building mutual trust, respect, and cooperation among team members."
+4.A.4.b.3,Training and Teaching Others,Work Activity,Work Activities,"Identifying the educational needs of others, developing formal educational or training programs or classes, and teaching or instructing others."
+4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",Work Activity,Work Activities,"Providing guidance and direction to subordinates, including setting performance standards and monitoring performance."
+4.A.4.b.5,Coaching and Developing Others,Work Activity,Work Activities,"Identifying the developmental needs of others and coaching, mentoring, or otherwise helping others to improve their knowledge or skills."
+4.A.4.b.6,Providing Consultation and Advice to Others,Work Activity,Work Activities,"Providing guidance and expert advice to management or other groups on technical, systems-, or process-related topics."
+4.A.4.c.1,Performing Administrative Activities,Work Activity,Work Activities,Performing day-to-day administrative tasks such as maintaining information files and processing paperwork.
+4.A.4.c.2,Staffing Organizational Units,Work Activity,Work Activities,"Recruiting, interviewing, selecting, hiring, and promoting employees in an organization."
+4.A.4.c.3,Monitoring and Controlling Resources,Work Activity,Work Activities,Monitoring and controlling resources and overseeing the spending of money.

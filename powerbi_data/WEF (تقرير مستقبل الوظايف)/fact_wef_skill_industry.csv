@@ -1,0 +1,61 @@
+Skill ID,Skill Name,Industry ID,Industry Name,Rank,Share of Employers (%)
+0,AI and big data,3,Automotive and Aerospace,1,100
+0,AI and big data,21,Telecommunications,2,100
+0,AI and big data,17,Professional services,3,98
+0,AI and big data,10,Information and technology services,4,97
+0,AI and big data,12,Insurance and pensions management,5,97
+0,AI and big data,8,Financial services and capital markets,6,95
+0,AI and big data,20,Supply chain and transportation,7,94
+0,AI and big data,13,Medical and healthcare services,8,92
+0,AI and big data,7,Energy technology and utilities,9,90
+0,AI and big data,9,Government and public sector,10,90
+1,Networks and cybersecurity,8,Financial services and capital markets,1,82
+1,Networks and cybersecurity,12,Insurance and pensions management,2,81
+1,Networks and cybersecurity,7,Energy technology and utilities,3,79
+1,Networks and cybersecurity,13,Medical and healthcare services,4,78
+1,Networks and cybersecurity,3,Automotive and Aerospace,5,78
+1,Networks and cybersecurity,9,Government and public sector,6,78
+1,Networks and cybersecurity,20,Supply chain and transportation,7,76
+1,Networks and cybersecurity,21,Telecommunications,8,75
+1,Networks and cybersecurity,1,Advanced manufacturing,9,74
+1,Networks and cybersecurity,10,Information and technology services,10,74
+2,Technological literacy,3,Automotive and Aerospace,1,84
+2,Technological literacy,8,Financial services and capital markets,2,84
+2,Technological literacy,13,Medical and healthcare services,3,81
+2,Technological literacy,12,Insurance and pensions management,4,81
+2,Technological literacy,20,Supply chain and transportation,5,77
+2,Technological literacy,5,Education and training,6,76
+2,Technological literacy,15,Oil and gas,7,76
+2,Technological literacy,17,Professional services,8,75
+2,Technological literacy,1,Advanced manufacturing,9,73
+2,Technological literacy,16,Production of consumer goods,10,72
+3,Creative thinking,12,Insurance and pensions management,1,86
+3,Creative thinking,5,Education and training,2,79
+3,Creative thinking,13,Medical and healthcare services,3,76
+3,Creative thinking,1,Advanced manufacturing,4,76
+3,Creative thinking,21,Telecommunications,5,75
+3,Creative thinking,10,Information and technology services,6,75
+3,Creative thinking,18,Real estate,7,73
+3,Creative thinking,17,Professional services,8,69
+3,Creative thinking,20,Supply chain and transportation,9,69
+3,Creative thinking,16,Production of consumer goods,10,69
+4,"Resilience, flexibility and agility",2,"Agriculture, forestry, and fishing",1,83
+4,"Resilience, flexibility and agility",21,Telecommunications,2,79
+4,"Resilience, flexibility and agility",10,Information and technology services,3,78
+4,"Resilience, flexibility and agility",16,Production of consumer goods,4,73
+4,"Resilience, flexibility and agility",12,Insurance and pensions management,5,72
+4,"Resilience, flexibility and agility",3,Automotive and Aerospace,6,71
+4,"Resilience, flexibility and agility",1,Advanced manufacturing,7,71
+4,"Resilience, flexibility and agility",19,Retail and wholesale of consumer goods,8,69
+4,"Resilience, flexibility and agility",8,Financial services and capital markets,9,68
+4,"Resilience, flexibility and agility",6,Electronics,10,68
+5,Curiosity and lifelong learning,5,Education and training,1,79
+5,Curiosity and lifelong learning,12,Insurance and pensions management,2,77
+5,Curiosity and lifelong learning,21,Telecommunications,3,75
+5,Curiosity and lifelong learning,18,Real estate,4,68
+5,Curiosity and lifelong learning,10,Information and technology services,5,68
+5,Curiosity and lifelong learning,3,Automotive and Aerospace,6,68
+5,Curiosity and lifelong learning,7,Energy technology and utilities,7,67
+5,Curiosity and lifelong learning,19,Retail and wholesale of consumer goods,8,67
+5,Curiosity and lifelong learning,15,Oil and gas,9,64
+5,Curiosity and lifelong learning,13,Medical and healthcare services,10,64

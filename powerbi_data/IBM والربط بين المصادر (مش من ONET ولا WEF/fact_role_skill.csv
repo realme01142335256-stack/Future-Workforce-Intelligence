@@ -1,0 +1,190 @@
+﻿IBM JobRole,Skill ID,Avg Importance,Avg Level,SOC Codes Used,Elements Used,Weakest Confidence
+Healthcare Representative,0,2.825,3.465,1,2,Low
+Healthcare Representative,1,2.735,2.825,1,2,Low
+Healthcare Representative,10,2.5,2.81,1,2,Low
+Healthcare Representative,12,3.4067,3.3167,1,3,Low
+Healthcare Representative,13,2.08,1.84,1,2,Low
+Healthcare Representative,14,4.085,3.98,1,2,Low
+Healthcare Representative,15,2.3267,2.3233,1,3,Low
+Healthcare Representative,16,2.0,1.0,1,1,Low
+Healthcare Representative,17,3.385,3.54,1,2,Low
+Healthcare Representative,18,2.2375,2.27,1,4,Low
+Healthcare Representative,19,1.88,1.12,1,1,Low
+Healthcare Representative,2,3.025,3.34,1,2,Low
+Healthcare Representative,21,1.57,0.99,1,1,Low
+Healthcare Representative,22,2.5,2.4025,1,4,Low
+Healthcare Representative,24,3.3367,3.54,1,3,Low
+Healthcare Representative,25,2.19,1.94,1,2,Low
+Healthcare Representative,3,2.89,3.37,1,3,Low
+Healthcare Representative,5,2.9733,3.3467,1,3,Low
+Healthcare Representative,6,2.7267,2.38,1,3,Low
+Healthcare Representative,7,2.335,2.065,1,2,Low
+Healthcare Representative,8,3.0,3.435,1,2,Low
+Human Resources,0,3.0875,3.535,2,2,Low
+Human Resources,1,2.3525,2.0125,2,2,Low
+Human Resources,10,2.44,2.4675,2,2,Low
+Human Resources,12,3.5983,3.62,2,3,Low
+Human Resources,13,1.685,0.75,2,1,Low
+Human Resources,14,3.4025,3.7175,2,2,Low
+Human Resources,15,3.08,3.2983,2,3,Low
+Human Resources,16,1.685,0.685,2,1,Low
+Human Resources,17,1.94,1.715,2,2,Low
+Human Resources,18,2.0357,1.5271,2,4,Low
+Human Resources,19,1.75,0.75,1,1,High
+Human Resources,2,3.6825,3.4825,2,2,Low
+Human Resources,21,1.37,0.41,1,1,Low
+Human Resources,22,2.4212,2.0462,2,4,Low
+Human Resources,24,3.23,3.27,2,3,Low
+Human Resources,25,1.602,0.828,2,4,Low
+Human Resources,3,2.8183,3.0,2,3,Low
+Human Resources,5,3.2617,3.61,2,3,Low
+Human Resources,6,2.93,2.7633,2,3,Low
+Human Resources,7,3.4533,3.725,2,3,Low
+Human Resources,8,3.5175,3.8825,2,2,Low
+Laboratory Technician,0,3.6433,3.985,3,2,Low
+Laboratory Technician,1,2.6783,2.5933,3,2,Low
+Laboratory Technician,10,2.75,2.73,3,2,Medium
+Laboratory Technician,12,3.2344,3.1956,3,3,Medium
+Laboratory Technician,13,1.7283,1.19,3,2,Medium
+Laboratory Technician,14,2.63,2.7183,3,2,Medium
+Laboratory Technician,15,3.115,3.2175,3,3,Medium
+Laboratory Technician,16,1.58,0.79,3,1,Medium
+Laboratory Technician,17,2.01,1.8167,3,1,Medium
+Laboratory Technician,18,2.0617,1.6967,3,4,Medium
+Laboratory Technician,19,3.1233,3.21,3,1,Medium
+Laboratory Technician,2,3.6533,3.7333,3,2,Medium
+Laboratory Technician,21,1.58,1.24,1,1,Medium
+Laboratory Technician,22,2.8117,2.7392,3,4,Medium
+Laboratory Technician,24,3.4311,3.5811,3,3,Medium
+Laboratory Technician,25,2.8573,2.708,3,5,Medium
+Laboratory Technician,3,2.8744,3.0856,3,3,Medium
+Laboratory Technician,5,3.4078,3.7489,3,3,Medium
+Laboratory Technician,6,2.5762,2.4525,3,3,Medium
+Laboratory Technician,7,2.1888,1.9962,3,3,Medium
+Laboratory Technician,8,3.7983,3.8817,3,2,Medium
+Manager,0,3.355,3.635,1,2,Low
+Manager,1,2.26,2.215,1,2,Low
+Manager,10,3.12,3.185,1,2,Medium
+Manager,12,3.59,3.7167,1,3,Medium
+Manager,13,1.91,1.605,1,2,Medium
+Manager,14,3.7,3.88,1,2,Medium
+Manager,15,3.44,3.8567,1,3,Medium
+Manager,16,1.5,0.62,1,1,Medium
+Manager,17,2.69,2.83,1,2,Medium
+Manager,18,3.12,3.3825,1,4,Medium
+Manager,19,2.38,2.12,1,1,Medium
+Manager,2,3.565,3.575,1,2,Medium
+Manager,21,1.4,0.63,1,1,Medium
+Manager,22,2.4975,2.4075,1,4,Medium
+Manager,24,3.3733,3.5433,1,3,Medium
+Manager,25,1.56,0.69,1,4,Medium
+Manager,3,3.3567,3.61,1,3,Medium
+Manager,5,3.4733,3.68,1,3,Medium
+Manager,6,3.8767,4.1433,1,3,Medium
+Manager,7,3.63,4.0933,1,3,Medium
+Manager,8,3.96,4.075,1,2,Medium
+Manufacturing Director,0,3.215,3.59,1,2,Low
+Manufacturing Director,1,2.56,2.515,1,2,Low
+Manufacturing Director,10,3.565,3.815,1,2,Medium
+Manufacturing Director,12,3.3067,3.4867,1,3,Medium
+Manufacturing Director,13,2.115,2.1,1,2,Medium
+Manufacturing Director,14,3.285,3.485,1,2,Medium
+Manufacturing Director,15,3.4567,3.89,1,3,Medium
+Manufacturing Director,16,1.62,0.75,1,1,Medium
+Manufacturing Director,17,2.215,2.2,1,2,Medium
+Manufacturing Director,18,3.24,3.67,1,4,Medium
+Manufacturing Director,19,3.12,3.88,1,1,Medium
+Manufacturing Director,2,3.63,3.81,1,2,Medium
+Manufacturing Director,21,1.7,1.46,1,1,Medium
+Manufacturing Director,22,2.75,2.7525,1,4,Medium
+Manufacturing Director,24,3.5467,3.9167,1,3,Medium
+Manufacturing Director,25,2.252,2.074,1,5,Medium
+Manufacturing Director,3,3.3967,4.1233,1,3,Medium
+Manufacturing Director,5,3.6733,4.2433,1,3,Medium
+Manufacturing Director,6,3.5233,3.9867,1,3,Medium
+Manufacturing Director,7,3.4233,3.8033,1,3,Medium
+Manufacturing Director,8,3.735,3.765,1,2,Medium
+Research Director,0,3.8225,4.66,2,2,Low
+Research Director,1,2.815,3.13,2,2,Low
+Research Director,10,3.1225,3.6575,2,2,Low
+Research Director,12,3.2617,3.435,2,3,Low
+Research Director,13,2.71,3.1325,2,2,Low
+Research Director,14,3.3025,3.85,2,2,Low
+Research Director,15,3.5917,4.3767,2,3,Low
+Research Director,16,1.88,1.37,2,1,Low
+Research Director,17,2.4175,2.6425,2,2,Low
+Research Director,18,2.9325,3.4288,2,4,Low
+Research Director,19,2.56,2.56,2,1,Low
+Research Director,2,3.965,4.14,2,2,Low
+Research Director,21,1.68,1.17,1,1,Low
+Research Director,22,2.7038,2.7338,2,4,Low
+Research Director,24,3.8333,4.4583,2,3,Low
+Research Director,25,1.8044,1.43,2,5,Low
+Research Director,3,3.6817,4.3167,2,3,Low
+Research Director,5,3.8283,4.3883,2,3,Low
+Research Director,6,3.74,4.245,2,3,Low
+Research Director,7,3.2417,3.9367,2,3,Low
+Research Director,8,4.0325,4.545,2,2,Low
+Research Scientist,0,3.695,4.7,3,2,Low
+Research Scientist,1,2.476,2.734,3,2,Low
+Research Scientist,10,3.2067,3.4583,3,2,Medium
+Research Scientist,12,3.2,3.2633,3,3,Medium
+Research Scientist,13,1.8167,1.465,3,2,Medium
+Research Scientist,14,2.5317,2.5383,3,2,Medium
+Research Scientist,15,3.3067,4.0789,3,3,Medium
+Research Scientist,16,2.3733,2.4167,3,1,Medium
+Research Scientist,17,2.02,2.1567,3,2,Medium
+Research Scientist,18,2.29,2.4075,3,4,Medium
+Research Scientist,19,2.6667,2.96,3,1,Medium
+Research Scientist,2,3.6783,3.945,3,2,Medium
+Research Scientist,21,1.65,1.68,1,1,Medium
+Research Scientist,22,2.6675,2.7817,3,4,Medium
+Research Scientist,24,3.9433,4.7489,3,3,Medium
+Research Scientist,25,2.4093,2.2764,3,5,Medium
+Research Scientist,3,3.4511,4.2678,3,3,Medium
+Research Scientist,5,3.8189,4.6822,3,3,Medium
+Research Scientist,6,3.0833,3.3789,3,3,Medium
+Research Scientist,7,2.4444,2.6989,3,3,Medium
+Research Scientist,8,4.1367,4.9583,3,2,Medium
+Sales Executive,0,3.2,3.8875,2,2,Low
+Sales Executive,1,2.68,2.6875,2,2,Low
+Sales Executive,10,3.06,3.345,2,2,Low
+Sales Executive,12,3.5083,3.5467,2,3,Low
+Sales Executive,13,1.8275,1.355,2,2,Low
+Sales Executive,14,4.035,4.27,2,2,Low
+Sales Executive,15,3.26,3.6183,2,3,Low
+Sales Executive,16,1.81,0.875,2,1,Low
+Sales Executive,17,3.6425,3.9975,2,2,Low
+Sales Executive,18,2.5525,2.835,2,4,Low
+Sales Executive,19,1.815,1.06,2,1,Low
+Sales Executive,2,3.385,3.5275,2,2,Low
+Sales Executive,21,1.585,1.185,2,1,Low
+Sales Executive,22,2.4212,2.295,2,4,Low
+Sales Executive,24,3.4183,3.6233,2,3,Low
+Sales Executive,25,1.728,1.028,2,3,Low
+Sales Executive,3,3.3383,3.7167,2,3,Low
+Sales Executive,5,3.29,3.7083,2,3,Low
+Sales Executive,6,3.5383,3.6917,2,3,Low
+Sales Executive,7,3.152,3.426,2,3,Low
+Sales Executive,8,3.4575,3.92,2,2,Low
+Sales Representative,0,3.1233,3.6167,3,2,Low
+Sales Representative,1,2.718,2.88,3,2,Low
+Sales Representative,10,2.5217,2.56,3,2,Medium
+Sales Representative,12,3.44,3.3567,3,3,Medium
+Sales Representative,13,1.794,1.354,3,2,Medium
+Sales Representative,14,4.0217,4.255,3,2,Medium
+Sales Representative,15,2.4633,2.5811,3,3,Medium
+Sales Representative,16,1.7067,0.9167,3,1,Medium
+Sales Representative,17,3.3967,3.7283,3,2,Medium
+Sales Representative,18,2.12,1.8,3,4,Medium
+Sales Representative,19,1.88,1.12,1,1,High
+Sales Representative,2,3.3933,3.545,3,2,Medium
+Sales Representative,21,1.595,1.115,2,1,High
+Sales Representative,22,2.4067,2.2383,3,4,Medium
+Sales Representative,24,3.1678,3.2356,3,3,Medium
+Sales Representative,25,1.8836,1.4109,3,5,Medium
+Sales Representative,3,3.2278,3.4633,3,3,Medium
+Sales Representative,5,3.1933,3.4211,3,3,Medium
+Sales Representative,6,2.7756,2.6544,3,3,Medium
+Sales Representative,7,2.236,2.134,3,2,Medium
+Sales Representative,8,3.2717,3.555,3,2,Medium

@@ -1,0 +1,54 @@
+Skill ID,WEF Skill Name,O*NET Element ID,Element Name,Match Type,Confidence
+8,Analytical thinking,2.A.2.a,Critical Thinking,Direct,High
+8,Analytical thinking,4.A.2.a.4,Analyzing Data or Information,Direct,High
+3,Creative thinking,4.A.2.b.2,Thinking Creatively,Direct,High
+3,Creative thinking,1.A.1.b.1,Fluency of Ideas,Direct,Medium
+3,Creative thinking,1.A.1.b.2,Originality,Direct,Medium
+6,Leadership and social influence,4.A.4.b.4,"Guiding, Directing, and Motivating Subordinates",Direct,High
+6,Leadership and social influence,4.A.4.b.2,Developing and Building Teams,Direct,Medium
+6,Leadership and social influence,2.B.1.c,Persuasion,Direct,Medium
+2,Technological literacy,4.A.3.b.1,Working with Computers,Direct,High
+2,Technological literacy,2.C.3.a,Computers and Electronics,Direct,High
+12,Empathy and active listening,2.A.1.b,Active Listening,Direct,High
+12,Empathy and active listening,2.B.1.a,Social Perceptiveness,Direct,High
+12,Empathy and active listening,4.A.4.a.5,Assisting and Caring for Others,Direct,Medium
+5,Curiosity and lifelong learning,2.A.2.b,Active Learning,Direct,High
+5,Curiosity and lifelong learning,4.A.2.b.3,Updating and Using Relevant Knowledge,Direct,High
+5,Curiosity and lifelong learning,2.A.2.c,Learning Strategies,Direct,Medium
+7,Talent management,2.B.5.d,Management of Personnel Resources,Direct,High
+7,Talent management,4.A.4.c.2,Staffing Organizational Units,Direct,High
+7,Talent management,2.C.1.f,Personnel and Human Resources,Direct,Medium
+14,Service orientation and customer service,2.B.1.f,Service Orientation,Direct,High
+14,Service orientation and customer service,2.C.1.e,Customer and Personal Service,Direct,High
+0,AI and big data,4.A.2.a.4,Analyzing Data or Information,Proxy,Low
+0,AI and big data,2.C.3.a,Computers and Electronics,Proxy,Low
+10,Systems thinking,2.B.4.g,Systems Analysis,Direct,High
+10,Systems thinking,2.B.4.h,Systems Evaluation,Direct,High
+18,Resource management and operations,2.B.5.b,Management of Financial Resources,Direct,High
+18,Resource management and operations,2.B.5.c,Management of Material Resources,Direct,High
+18,Resource management and operations,4.A.4.c.3,Monitoring and Controlling Resources,Direct,High
+18,Resource management and operations,2.B.3.a,Operations Analysis,Direct,Medium
+19,Quality control,2.B.3.m,Quality Control Analysis,Direct,High
+15,Teaching and mentoring,2.B.1.e,Instructing,Direct,High
+15,Teaching and mentoring,4.A.4.b.3,Training and Teaching Others,Direct,High
+15,Teaching and mentoring,4.A.4.b.5,Coaching and Developing Others,Direct,High
+1,Networks and cybersecurity,2.C.9.a,Telecommunications,Proxy,Low
+1,Networks and cybersecurity,2.C.3.a,Computers and Electronics,Proxy,Low
+13,Design and user experience,2.B.3.b,Technology Design,Direct,Medium
+13,Design and user experience,2.C.3.c,Design,Direct,Medium
+21,Multi-lingualism,2.C.7.b,Foreign Language,Direct,High
+17,Marketing and media,2.C.1.d,Sales and Marketing,Direct,High
+17,Marketing and media,2.C.9.b,Communications and Media,Direct,High
+24,"Reading, writing and mathematics",2.A.1.a,Reading Comprehension,Direct,High
+24,"Reading, writing and mathematics",2.A.1.c,Writing,Direct,High
+24,"Reading, writing and mathematics",2.A.1.e,Mathematics,Direct,High
+16,Programming,2.B.3.e,Programming,Direct,High
+25,"Manual dexterity, endurance and precision",1.A.2.a.2,Manual Dexterity,Direct,High
+25,"Manual dexterity, endurance and precision",1.A.2.a.3,Finger Dexterity,Direct,High
+25,"Manual dexterity, endurance and precision",1.A.2.a.1,Arm-Hand Steadiness,Direct,Medium
+25,"Manual dexterity, endurance and precision",1.A.2.b.1,Control Precision,Direct,Medium
+25,"Manual dexterity, endurance and precision",1.A.3.b.1,Stamina,Direct,Medium
+22,Sensory-processing abilities,1.A.4.a.1,Near Vision,Direct,Medium
+22,Sensory-processing abilities,1.A.4.a.2,Far Vision,Direct,Medium
+22,Sensory-processing abilities,1.A.4.b.1,Hearing Sensitivity,Direct,Medium
+22,Sensory-processing abilities,1.A.4.b.2,Auditory Attention,Direct,Medium
